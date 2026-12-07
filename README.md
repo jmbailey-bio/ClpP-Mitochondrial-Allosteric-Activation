@@ -1,11 +1,13 @@
 # Bidirectional Inter-Subunit Allosteric Gating, Human Genetics, and Post-Approval Pharmacovigilance of Human Mitochondrial ClpP
 
 [![Verified Reproducible](https://github.com/jmbailey-bio/ClpP-Mitochondrial-Allosteric-Activation/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/ClpP-Mitochondrial-Allosteric-Activation/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950965.svg)](https://doi.org/10.5281/zenodo.24950965)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey (Independent Researcher)  
 **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
 **Date:** December 7, 2026  
+**Zenodo Preprint DOI:** [10.5281/zenodo.24950965](https://doi.org/10.5281/zenodo.24950965)  
 **Preprint Manuscript:** [ClpP_Mitochondrial_Allosteric_Activation_Preprint.pdf](ClpP_Mitochondrial_Allosteric_Activation_Preprint.pdf) ([Markdown source](ClpP_Mitochondrial_Allosteric_Activation_Preprint.md))
 
 ---

@@ -4,6 +4,7 @@
 **ORCID:** 0009-0000-6433-5772 (https://orcid.org/0009-0000-6433-5772)  
 **Contact:** jacob.michael.bailey@gmail.com  
 **Date:** December 7, 2026  
+**Preprint DOI:** https://doi.org/10.5281/zenodo.24950965  
 **Code & Data Repository:** https://github.com/jmbailey-bio/ClpP-Mitochondrial-Allosteric-Activation  
 **Keywords:** Mitochondrial ClpP, allosteric gating, dordaviprone (ONC201), OICR-18704, Perrault syndrome, FAERS pharmacovigilance, Pfizer CNS MPO, RDKit
 

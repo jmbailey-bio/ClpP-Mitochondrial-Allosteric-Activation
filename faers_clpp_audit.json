@@ -1,0 +1,865 @@
+{
+  "quarters": [
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "demo_dedup_audit": {
+    "raw_demo_rows": 3269380,
+    "unique_caseids_pre_delete": 2893356,
+    "fda_deleted_total_list": 40657,
+    "fda_deleted_in_window": 12062,
+    "final_deduplicated_cases": 2881294
+  },
+  "investigational_clpp_ps_mentions": {},
+  "dordaviprone_qtc_broad_pt_breakdown": {
+    "SYNCOPE": 1,
+    "SINUS BRADYCARDIA": 1
+  },
+  "dordaviprone_strict_ecg_qt_counts": {
+    "glioma_cns": "0/98",
+    "all_indications": "0/119"
+  },
+  "dordaviprone_broad_cardiac_cases": [
+    {
+      "caseid": "26116360",
+      "caseversion": 3,
+      "primaryid": "261163603",
+      "quarter": "2026Q1",
+      "in_glioma_cns_stratum": true,
+      "strict_ecg_qt_match": false,
+      "all_reported_pts": [
+        "ASTHENIA",
+        "BALANCE DISORDER",
+        "DIZZINESS",
+        "FALL",
+        "INTRAVENTRICULAR HAEMORRHAGE",
+        "SYNCOPE"
+      ],
+      "concomitant_drugs": [
+        "BEVACIZUMAB",
+        "DEXAMETHASONE",
+        "DOCUSATE SODIUM",
+        "MEMANTINE",
+        "MORNIFLUMATE",
+        "ONDANSETRON",
+        "PANTOPRAZOLE",
+        "SULFAMETHOXAZOLE\\TRIMETHOPRIM"
+      ]
+    },
+    {
+      "caseid": "27095854",
+      "caseversion": 1,
+      "primaryid": "270958541",
+      "quarter": "2026Q3",
+      "in_glioma_cns_stratum": true,
+      "strict_ecg_qt_match": false,
+      "all_reported_pts": [
+        "BLOOD MAGNESIUM INCREASED",
+        "BLOOD PHOSPHORUS INCREASED",
+        "BUNDLE BRANCH BLOCK LEFT",
+        "SEIZURE",
+        "SINUS BRADYCARDIA"
+      ],
+      "concomitant_drugs": []
+    }
+  ],
+  "modeyso_fda_spl_qtc_trial_rates": {
+    "sec52_qtc_increase_gt_60ms_pct": 6.0,
+    "sec52_qtc_gt_500ms_pct": 1.2,
+    "sec52_post_baseline_ecg_n": 82,
+    "sec122_mean_delta_qtcf_ms": 11.8,
+    "sec122_delta_qtcf_90ci_ms": [
+      9.8,
+      13.7
+    ]
+  },
+  "strict_ecg_qt_sensitivity": [
+    {
+      "stratum": "Glioma_CNS_Tumor_Only",
+      "contrast": "DORDAVIPRONE_vs_VORASIDENIB",
+      "target_strict_qt_a": 0,
+      "target_total": 98,
+      "target_pct": 0.0,
+      "comp_strict_qt_c": 2,
+      "comp_total": 480,
+      "comp_pct": 0.42,
+      "ror": 0.972,
+      "ci95_low": 0.046,
+      "ci95_high": 20.394,
+      "fisher_p": 1.0,
+      "haldane_applied": 1
+    },
+    {
+      "stratum": "Glioma_CNS_Tumor_Only",
+      "contrast": "DORDAVIPRONE_vs_TEMOZOLOMIDE",
+      "target_strict_qt_a": 0,
+      "target_total": 98,
+      "target_pct": 0.0,
+      "comp_strict_qt_c": 0,
+      "comp_total": 989,
+      "comp_pct": 0.0,
+      "ror": 10.046,
+      "ci95_low": 0.198,
+      "ci95_high": 509.045,
+      "fisher_p": 1.0,
+      "haldane_applied": 1
+    },
+    {
+      "stratum": "Glioma_CNS_Tumor_Only",
+      "contrast": "DORDAVIPRONE_vs_LOMUSTINE",
+      "target_strict_qt_a": 0,
+      "target_total": 98,
+      "target_pct": 0.0,
+      "comp_strict_qt_c": 0,
+      "comp_total": 43,
+      "comp_pct": 0.0,
+      "ror": 0.442,
+      "ci95_low": 0.009,
+      "ci95_high": 22.62,
+      "fisher_p": 1.0,
+      "haldane_applied": 1
+    },
+    {
+      "stratum": "All_Indications",
+      "contrast": "DORDAVIPRONE_vs_VORASIDENIB",
+      "target_strict_qt_a": 0,
+      "target_total": 119,
+      "target_pct": 0.0,
+      "comp_strict_qt_c": 5,
+      "comp_total": 579,
+      "comp_pct": 0.86,
+      "ror": 0.437,
+      "ci95_low": 0.024,
+      "ci95_high": 7.957,
+      "fisher_p": 0.5947901917423137,
+      "haldane_applied": 1
+    },
+    {
+      "stratum": "All_Indications",
+      "contrast": "DORDAVIPRONE_vs_TEMOZOLOMIDE",
+      "target_strict_qt_a": 0,
+      "target_total": 119,
+      "target_pct": 0.0,
+      "comp_strict_qt_c": 2,
+      "comp_total": 1789,
+      "comp_pct": 0.11,
+      "ror": 2.992,
+      "ci95_low": 0.143,
+      "ci95_high": 62.666,
+      "fisher_p": 1.0,
+      "haldane_applied": 1
+    },
+    {
+      "stratum": "All_Indications",
+      "contrast": "DORDAVIPRONE_vs_LOMUSTINE",
+      "target_strict_qt_a": 0,
+      "target_total": 119,
+      "target_pct": 0.0,
+      "comp_strict_qt_c": 0,
+      "comp_total": 86,
+      "comp_pct": 0.0,
+      "ror": 0.724,
+      "ci95_low": 0.014,
+      "ci95_high": 36.837,
+      "fisher_p": 1.0,
+      "haldane_applied": 1
+    },
+    {
+      "stratum": "All_Indications",
+      "contrast": "BORTEZOMIB_vs_TEMOZOLOMIDE",
+      "target_strict_qt_a": 31,
+      "target_total": 4536,
+      "target_pct": 0.68,
+      "comp_strict_qt_c": 2,
+      "comp_total": 1789,
+      "comp_pct": 0.11,
+      "ror": 6.148,
+      "ci95_low": 1.47,
+      "ci95_high": 25.717,
+      "fisher_p": 0.0029343111262308407,
+      "haldane_applied": 0
+    }
+  ],
+  "dordaviprone_hypersensitivity_pt_breakdown": {
+    "RASH": 1,
+    "ERYTHEMA": 1,
+    "HYPERSENSITIVITY": 1,
+    "RASH PRURITIC": 1
+  },
+  "drug_summary": {
+    "DORDAVIPRONE": {
+      "ps_all_indications": 119,
+      "ps_glioma_cns_only": 98,
+      "glioma_cns_share_pct": 82.4,
+      "quarterly_ps": {
+        "2024Q4": 0,
+        "2025Q1": 0,
+        "2025Q2": 0,
+        "2025Q3": 1,
+        "2025Q4": 25,
+        "2026Q1": 14,
+        "2026Q2": 32,
+        "2026Q3": 47
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 0,
+        "2025Q1": 0,
+        "2025Q2": 0,
+        "2025Q3": 1,
+        "2025Q4": 27,
+        "2026Q1": 13,
+        "2026Q2": 34,
+        "2026Q3": 44
+      },
+      "cluster_counts_all": {
+        "QTc_Arrhythmia_Syncope": 2,
+        "Hypersensitivity_Cutaneous": 3,
+        "Neuropsychiatric_CNS_Fatigue": 29,
+        "Hepatotoxicity_Transaminitis": 1,
+        "Myelosuppression_Cytopenias": 4,
+        "Peripheral_Neuropathy_Neurotoxicity": 4,
+        "Urinary_Tract_Infection_NegCtrl": 0
+      },
+      "cluster_counts_glioma": {
+        "QTc_Arrhythmia_Syncope": 2,
+        "Hypersensitivity_Cutaneous": 2,
+        "Neuropsychiatric_CNS_Fatigue": 28,
+        "Hepatotoxicity_Transaminitis": 0,
+        "Myelosuppression_Cytopenias": 3,
+        "Peripheral_Neuropathy_Neurotoxicity": 4,
+        "Urinary_Tract_Infection_NegCtrl": 0
+      },
+      "strict_ecg_qt_all": 0,
+      "strict_ecg_qt_glioma": 0,
+      "top_10_pts": [
+        [
+          "DEATH",
+          59
+        ],
+        [
+          "FATIGUE",
+          15
+        ],
+        [
+          "DISEASE PROGRESSION",
+          11
+        ],
+        [
+          "NEOPLASM PROGRESSION",
+          9
+        ],
+        [
+          "NAUSEA",
+          8
+        ],
+        [
+          "VOMITING",
+          7
+        ],
+        [
+          "SEIZURE",
+          6
+        ],
+        [
+          "PRODUCT DOSE OMISSION ISSUE",
+          6
+        ],
+        [
+          "HOSPITALISATION",
+          6
+        ],
+        [
+          "HYDROCEPHALUS",
+          5
+        ]
+      ],
+      "top_5_indications": [
+        [
+          "BRAIN NEOPLASM MALIGNANT",
+          53
+        ],
+        [
+          "BRAIN STEM GLIOMA",
+          41
+        ],
+        [
+          "PRODUCT USED FOR UNKNOWN INDICATION",
+          15
+        ],
+        [
+          "MALIGNANT NEOPLASM OF SPINAL CORD",
+          3
+        ],
+        [
+          "MALIGNANT CENTRAL NERVOUS SYSTEM NEOPLASM",
+          2
+        ]
+      ]
+    },
+    "VORASIDENIB": {
+      "ps_all_indications": 579,
+      "ps_glioma_cns_only": 480,
+      "glioma_cns_share_pct": 82.9,
+      "quarterly_ps": {
+        "2024Q4": 23,
+        "2025Q1": 63,
+        "2025Q2": 65,
+        "2025Q3": 79,
+        "2025Q4": 77,
+        "2026Q1": 106,
+        "2026Q2": 81,
+        "2026Q3": 85
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 35,
+        "2025Q1": 65,
+        "2025Q2": 71,
+        "2025Q3": 85,
+        "2025Q4": 76,
+        "2026Q1": 85,
+        "2026Q2": 86,
+        "2026Q3": 76
+      },
+      "cluster_counts_all": {
+        "QTc_Arrhythmia_Syncope": 7,
+        "Hypersensitivity_Cutaneous": 14,
+        "Neuropsychiatric_CNS_Fatigue": 154,
+        "Hepatotoxicity_Transaminitis": 189,
+        "Myelosuppression_Cytopenias": 12,
+        "Peripheral_Neuropathy_Neurotoxicity": 12,
+        "Urinary_Tract_Infection_NegCtrl": 9
+      },
+      "cluster_counts_glioma": {
+        "QTc_Arrhythmia_Syncope": 3,
+        "Hypersensitivity_Cutaneous": 9,
+        "Neuropsychiatric_CNS_Fatigue": 141,
+        "Hepatotoxicity_Transaminitis": 146,
+        "Myelosuppression_Cytopenias": 9,
+        "Peripheral_Neuropathy_Neurotoxicity": 11,
+        "Urinary_Tract_Infection_NegCtrl": 9
+      },
+      "strict_ecg_qt_all": 5,
+      "strict_ecg_qt_glioma": 2,
+      "top_10_pts": [
+        [
+          "ALANINE AMINOTRANSFERASE INCREASED",
+          81
+        ],
+        [
+          "ASPARTATE AMINOTRANSFERASE INCREASED",
+          68
+        ],
+        [
+          "FATIGUE",
+          61
+        ],
+        [
+          "MALIGNANT NEOPLASM PROGRESSION",
+          42
+        ],
+        [
+          "SEIZURE",
+          39
+        ],
+        [
+          "HEADACHE",
+          37
+        ],
+        [
+          "NAUSEA",
+          35
+        ],
+        [
+          "HEPATIC CYTOLYSIS",
+          33
+        ],
+        [
+          "HEPATIC ENZYME INCREASED",
+          31
+        ],
+        [
+          "GAMMA-GLUTAMYLTRANSFERASE INCREASED",
+          26
+        ]
+      ],
+      "top_5_indications": [
+        [
+          "BRAIN NEOPLASM MALIGNANT",
+          194
+        ],
+        [
+          "PRODUCT USED FOR UNKNOWN INDICATION",
+          86
+        ],
+        [
+          "ASTROCYTOMA",
+          81
+        ],
+        [
+          "OLIGODENDROGLIOMA",
+          71
+        ],
+        [
+          "GLIOMA",
+          51
+        ]
+      ]
+    },
+    "TEMOZOLOMIDE": {
+      "ps_all_indications": 1789,
+      "ps_glioma_cns_only": 989,
+      "glioma_cns_share_pct": 55.3,
+      "quarterly_ps": {
+        "2024Q4": 268,
+        "2025Q1": 293,
+        "2025Q2": 259,
+        "2025Q3": 217,
+        "2025Q4": 209,
+        "2026Q1": 175,
+        "2026Q2": 168,
+        "2026Q3": 200
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 296,
+        "2025Q1": 289,
+        "2025Q2": 253,
+        "2025Q3": 223,
+        "2025Q4": 206,
+        "2026Q1": 177,
+        "2026Q2": 154,
+        "2026Q3": 191
+      },
+      "cluster_counts_all": {
+        "QTc_Arrhythmia_Syncope": 3,
+        "Hypersensitivity_Cutaneous": 49,
+        "Neuropsychiatric_CNS_Fatigue": 161,
+        "Hepatotoxicity_Transaminitis": 36,
+        "Myelosuppression_Cytopenias": 259,
+        "Peripheral_Neuropathy_Neurotoxicity": 14,
+        "Urinary_Tract_Infection_NegCtrl": 6
+      },
+      "cluster_counts_glioma": {
+        "QTc_Arrhythmia_Syncope": 0,
+        "Hypersensitivity_Cutaneous": 32,
+        "Neuropsychiatric_CNS_Fatigue": 102,
+        "Hepatotoxicity_Transaminitis": 25,
+        "Myelosuppression_Cytopenias": 161,
+        "Peripheral_Neuropathy_Neurotoxicity": 8,
+        "Urinary_Tract_Infection_NegCtrl": 5
+      },
+      "strict_ecg_qt_all": 2,
+      "strict_ecg_qt_glioma": 0,
+      "top_10_pts": [
+        [
+          "PRODUCT USE IN UNAPPROVED INDICATION",
+          290
+        ],
+        [
+          "DEATH",
+          210
+        ],
+        [
+          "DISEASE PROGRESSION",
+          124
+        ],
+        [
+          "OFF LABEL USE",
+          120
+        ],
+        [
+          "THROMBOCYTOPENIA",
+          102
+        ],
+        [
+          "MALIGNANT NEOPLASM PROGRESSION",
+          68
+        ],
+        [
+          "NAUSEA",
+          53
+        ],
+        [
+          "FEBRILE NEUTROPENIA",
+          52
+        ],
+        [
+          "SEIZURE",
+          52
+        ],
+        [
+          "HAEMATOTOXICITY",
+          46
+        ]
+      ],
+      "top_5_indications": [
+        [
+          "GLIOBLASTOMA",
+          328
+        ],
+        [
+          "BRAIN NEOPLASM MALIGNANT",
+          215
+        ],
+        [
+          "GLIOMA",
+          100
+        ],
+        [
+          "GLIOBLASTOMA MULTIFORME",
+          63
+        ],
+        [
+          "PRODUCT USED FOR UNKNOWN INDICATION",
+          60
+        ]
+      ]
+    },
+    "LOMUSTINE": {
+      "ps_all_indications": 86,
+      "ps_glioma_cns_only": 43,
+      "glioma_cns_share_pct": 50.0,
+      "quarterly_ps": {
+        "2024Q4": 7,
+        "2025Q1": 10,
+        "2025Q2": 8,
+        "2025Q3": 9,
+        "2025Q4": 11,
+        "2026Q1": 9,
+        "2026Q2": 13,
+        "2026Q3": 19
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 7,
+        "2025Q1": 10,
+        "2025Q2": 8,
+        "2025Q3": 9,
+        "2025Q4": 11,
+        "2026Q1": 9,
+        "2026Q2": 13,
+        "2026Q3": 19
+      },
+      "cluster_counts_all": {
+        "QTc_Arrhythmia_Syncope": 0,
+        "Hypersensitivity_Cutaneous": 0,
+        "Neuropsychiatric_CNS_Fatigue": 14,
+        "Hepatotoxicity_Transaminitis": 0,
+        "Myelosuppression_Cytopenias": 8,
+        "Peripheral_Neuropathy_Neurotoxicity": 1,
+        "Urinary_Tract_Infection_NegCtrl": 3
+      },
+      "cluster_counts_glioma": {
+        "QTc_Arrhythmia_Syncope": 0,
+        "Hypersensitivity_Cutaneous": 0,
+        "Neuropsychiatric_CNS_Fatigue": 5,
+        "Hepatotoxicity_Transaminitis": 0,
+        "Myelosuppression_Cytopenias": 2,
+        "Peripheral_Neuropathy_Neurotoxicity": 0,
+        "Urinary_Tract_Infection_NegCtrl": 0
+      },
+      "strict_ecg_qt_all": 0,
+      "strict_ecg_qt_glioma": 0,
+      "top_10_pts": [
+        [
+          "DEATH",
+          38
+        ],
+        [
+          "SEIZURE",
+          6
+        ],
+        [
+          "PLATELET COUNT DECREASED",
+          4
+        ],
+        [
+          "FATIGUE",
+          4
+        ],
+        [
+          "MENTAL STATUS CHANGES",
+          3
+        ],
+        [
+          "THERAPY INTERRUPTED",
+          3
+        ],
+        [
+          "COGNITIVE DISORDER",
+          3
+        ],
+        [
+          "WHITE BLOOD CELL COUNT DECREASED",
+          3
+        ],
+        [
+          "URINARY TRACT INFECTION",
+          3
+        ],
+        [
+          "NEOPLASM",
+          3
+        ]
+      ],
+      "top_5_indications": [
+        [
+          "BRAIN NEOPLASM MALIGNANT",
+          41
+        ],
+        [
+          "PRODUCT USED FOR UNKNOWN INDICATION",
+          1
+        ],
+        [
+          "BREAST CANCER FEMALE",
+          1
+        ],
+        [
+          "BRAIN NEOPLASM",
+          1
+        ],
+        [
+          "GLIOBLASTOMA",
+          1
+        ]
+      ]
+    },
+    "BORTEZOMIB": {
+      "ps_all_indications": 4536,
+      "ps_glioma_cns_only": 0,
+      "glioma_cns_share_pct": 0.0,
+      "quarterly_ps": {
+        "2024Q4": 856,
+        "2025Q1": 461,
+        "2025Q2": 490,
+        "2025Q3": 503,
+        "2025Q4": 566,
+        "2026Q1": 622,
+        "2026Q2": 627,
+        "2026Q3": 411
+      },
+      "quarterly_ps_first_seen": {
+        "2024Q4": 922,
+        "2025Q1": 480,
+        "2025Q2": 503,
+        "2025Q3": 523,
+        "2025Q4": 581,
+        "2026Q1": 578,
+        "2026Q2": 594,
+        "2026Q3": 355
+      },
+      "cluster_counts_all": {
+        "QTc_Arrhythmia_Syncope": 49,
+        "Hypersensitivity_Cutaneous": 211,
+        "Neuropsychiatric_CNS_Fatigue": 184,
+        "Hepatotoxicity_Transaminitis": 88,
+        "Myelosuppression_Cytopenias": 506,
+        "Peripheral_Neuropathy_Neurotoxicity": 523,
+        "Urinary_Tract_Infection_NegCtrl": 36
+      },
+      "cluster_counts_glioma": {
+        "QTc_Arrhythmia_Syncope": 0,
+        "Hypersensitivity_Cutaneous": 0,
+        "Neuropsychiatric_CNS_Fatigue": 0,
+        "Hepatotoxicity_Transaminitis": 0,
+        "Myelosuppression_Cytopenias": 0,
+        "Peripheral_Neuropathy_Neurotoxicity": 0,
+        "Urinary_Tract_Infection_NegCtrl": 0
+      },
+      "strict_ecg_qt_all": 31,
+      "strict_ecg_qt_glioma": 0,
+      "top_10_pts": [
+        [
+          "PLASMA CELL MYELOMA",
+          727
+        ],
+        [
+          "OFF LABEL USE",
+          465
+        ],
+        [
+          "DRUG INEFFECTIVE",
+          417
+        ],
+        [
+          "INTENTIONAL PRODUCT USE ISSUE",
+          338
+        ],
+        [
+          "NEUROPATHY PERIPHERAL",
+          300
+        ],
+        [
+          "PLASMA CELL MYELOMA RECURRENT",
+          194
+        ],
+        [
+          "PLASMA CELL MYELOMA REFRACTORY",
+          164
+        ],
+        [
+          "THROMBOCYTOPENIA",
+          163
+        ],
+        [
+          "PNEUMONIA",
+          141
+        ],
+        [
+          "DEATH",
+          140
+        ]
+      ],
+      "top_5_indications": [
+        [
+          "PLASMA CELL MYELOMA",
+          3126
+        ],
+        [
+          "PRODUCT USED FOR UNKNOWN INDICATION",
+          402
+        ],
+        [
+          "PRIMARY AMYLOIDOSIS",
+          206
+        ],
+        [
+          "PLASMA CELL MYELOMA REFRACTORY",
+          164
+        ],
+        [
+          "MANTLE CELL LYMPHOMA",
+          132
+        ]
+      ]
+    }
+  },
+  "n_rows_total_grid": 56,
+  "n_excluded_n0_bortezomib_glioma": 7,
+  "n_testable_tests": 49,
+  "fdr_family_summary": {
+    "Dordaviprone_Glioma_CNS": {
+      "m_tests": 21,
+      "n_fdr_sig_q05": 4,
+      "neg_ctrl_uti_fdr_sig": 0
+    },
+    "Dordaviprone_All_Indications": {
+      "m_tests": 21,
+      "n_fdr_sig_q05": 3,
+      "neg_ctrl_uti_fdr_sig": 0
+    },
+    "Bortezomib_PositiveControl_All": {
+      "m_tests": 7,
+      "n_fdr_sig_q05": 5,
+      "neg_ctrl_uti_fdr_sig": 0
+    }
+  },
+  "n_fdr_sig_across_3_families": 12,
+  "negative_control_uti_fdr_sig_count": 0,
+  "dailymed_label_details": {
+    "DORDAVIPRONE": {
+      "brand": "MODEYSO",
+      "setid": "ad45b43e-fdef-47ad-9c34-055b41bdc576",
+      "spl_published_revision_date": "Jan 12, 2026",
+      "spl_title": "MODEYSO (DORDAVIPRONE) CAPSULE [JAZZ PHARMACEUTICALS, INC.]",
+      "has_boxed_warning": false,
+      "boxed_excerpt": "",
+      "section5_subheaders": [
+        "5.1 Hypersensitivity",
+        "5.2 QTc Interval Prolongation",
+        "5.3 Embryo-fetal Toxicity"
+      ],
+      "warn_qtc_dedicated_sec5": true,
+      "warn_qtc_body_mention": true,
+      "warn_cardiac_toxicity_sec5": false,
+      "sec53_cardiac_excerpt": ""
+    },
+    "VORASIDENIB": {
+      "brand": "VORANIGO",
+      "setid": "31405fee-55b7-4857-987e-2724ee76be84",
+      "spl_published_revision_date": "Sep 17, 2026",
+      "spl_title": "VORANIGO (VORASIDENIB) TABLET, FILM COATED [SERVIER PHARMACEUTICALS LLC]",
+      "has_boxed_warning": false,
+      "boxed_excerpt": "",
+      "section5_subheaders": [
+        "5.1 Hepatotoxicity",
+        "5.2 Embryo-Fetal Toxicity"
+      ],
+      "warn_qtc_dedicated_sec5": false,
+      "warn_qtc_body_mention": false,
+      "warn_cardiac_toxicity_sec5": false,
+      "sec53_cardiac_excerpt": ""
+    },
+    "TEMOZOLOMIDE": {
+      "brand": "TEMODAR",
+      "setid": "046a9011-3911-4d3f-a15f-fbb56d5aad56",
+      "spl_published_revision_date": "Mar 04, 2026",
+      "spl_title": "TEMODAR (TEMOZOLOMIDE) CAPSULE TEMODAR (TEMOZOLOMIDE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [MERCK SHARP & DOHME LLC]",
+      "has_boxed_warning": false,
+      "boxed_excerpt": "",
+      "section5_subheaders": [
+        "5.1 Myelosuppression",
+        "5.2 Hepatotoxicity",
+        "5.3 Pneumocystis Pneumonia",
+        "5.4 Secondary Malignancies",
+        "5.5 Embryo-Fetal Toxicity",
+        "5.6 Exposure to Opened Capsules"
+      ],
+      "warn_qtc_dedicated_sec5": false,
+      "warn_qtc_body_mention": false,
+      "warn_cardiac_toxicity_sec5": false,
+      "sec53_cardiac_excerpt": ""
+    },
+    "LOMUSTINE": {
+      "brand": "GLEOSTINE",
+      "setid": "3529fe2f-3c23-4862-bb20-b48026957082",
+      "spl_published_revision_date": "Nov 17, 2025",
+      "spl_title": "GLEOSTINE (LOMUSTINE) CAPSULE, GELATIN COATED [AZURITY PHARMACEUTICALS, INC.]",
+      "has_boxed_warning": true,
+      "boxed_excerpt": "WARNING: DELAYED MYELOSUPPRESSION AND RISK OF OVERDOSAGE DELAYED MYELOSUPPRESSION Gleostine causes myelosuppression including fatal myelosuppression. Myelosuppression is delayed, dose-related, and cumulative; occurring 4 to 6 weeks after drug administration and persisting for 1 to 2 weeks. Thrombocytopenia is generally more severe than leukopenia. Cumulative myelosuppression from Gleostine is mani",
+      "section5_subheaders": [
+        "5.1 Delayed Myelosuppression",
+        "5.2 Risk of Overdosage",
+        "5.3 Pulmonary Toxicity",
+        "5.4 Secondary Malignancies",
+        "5.5 Hepatotoxicity",
+        "5.6 Nephrotoxicity",
+        "5.7 Embryo-Fetal Toxicity"
+      ],
+      "warn_qtc_dedicated_sec5": false,
+      "warn_qtc_body_mention": false,
+      "warn_cardiac_toxicity_sec5": false,
+      "sec53_cardiac_excerpt": ""
+    },
+    "BORTEZOMIB": {
+      "brand": "VELCADE",
+      "setid": "1521d321-e724-4ffc-adad-34bf4f44fac7",
+      "spl_published_revision_date": "Sep 01, 2025",
+      "spl_title": "VELCADE (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+      "has_boxed_warning": false,
+      "boxed_excerpt": "",
+      "section5_subheaders": [
+        "5.1 Peripheral Neuropathy",
+        "5.2 Hypotension",
+        "5.3 Cardiac Toxicity",
+        "5.4 Pulmonary Toxicity",
+        "5.5 Posterior Reversible Encephalopathy Syndrome (PRES)",
+        "5.6 Gastrointestinal Toxicity",
+        "5.7 Thrombocytopenia/Neutropenia",
+        "5.8 Tumor Lysis Syndrome",
+        "5.9 Hepatic Toxicity",
+        "5.10 Thrombotic Microangiopathy",
+        "5.11 Embryo-Fetal Toxicity"
+      ],
+      "warn_qtc_dedicated_sec5": false,
+      "warn_qtc_body_mention": true,
+      "warn_cardiac_toxicity_sec5": true,
+      "sec53_cardiac_excerpt": "5.3 Cardiac Toxicity Acute development or exacerbation of congestive heart failure and new onset of decreased left ventricular ejection fraction have occurred during VELCADE therapy, including reports in patients with no risk factors for decreased left ventricular ejection fraction [see Adverse Reactions (6.1) ] . Patients with risk factors for, or existing heart disease should be frequently monitored. In the relapsed multiple myeloma study of VELCADE vs dexamethasone, the incidence of any treat"
+    }
+  }
+}

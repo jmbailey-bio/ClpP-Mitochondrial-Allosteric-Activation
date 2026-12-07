@@ -1,0 +1,11 @@
+gene,ensembl_id,functional_role,approved_name,lof_oe,lof_oe_upper_loeuf,lof_pLI,mis_oe,mis_z_score,syn_oe,sm_approved_drug,sm_clinical_precedence,sm_structure_with_ligand,sm_high_quality_pocket,n_safety_liabilities,n_unique_safety_events,safety_events_sample
+CLPP,ENSG00000125656,Mitochondrial_ClpP_Peptidase,caseinolytic mitochondrial matrix peptidase proteolytic subunit,0.511,0.8,0.015,0.895,0.9,1.159,0,0,1,0,0,0,None
+CLPX,ENSG00000166855,Endogenous_ClpX_Unfoldase,caseinolytic mitochondrial matrix peptidase chaperone subunit X,0.445,0.593,0.0139,0.81,2.23,0.915,0,0,0,0,0,0,None
+LONP1,ENSG00000196365,Parallel_Matrix_Protease,"lon peptidase 1, mitochondrial",0.315,0.425,1.0,0.989,0.17,1.313,0,0,1,1,0,0,None
+HSPD1,ENSG00000144381,Mitochondrial_HSP60_Chaperonin,heat shock protein family D (Hsp60) member 1,0.057,0.146,1.0,0.621,4.26,0.877,0,0,1,1,0,0,None
+HSPE1,ENSG00000115541,Mitochondrial_HSP10_Cochaperonin,heat shock protein family E (Hsp10) member 1,0.076,0.36,0.9909,0.615,1.79,1.048,0,0,1,1,0,0,None
+SDHA,ENSG00000073578,OXPHOS_Complex_II_Substrate,succinate dehydrogenase complex flavoprotein subunit A,0.612,0.779,0.0,0.762,3.04,0.921,0,0,1,0,0,0,None
+SDHB,ENSG00000117118,OXPHOS_Complex_II_Substrate,succinate dehydrogenase complex iron sulfur subunit B,0.528,0.761,0.0014,0.977,0.18,1.009,0,0,1,1,1,1,regulation of transcription factor activity
+TUFM,ENSG00000178952,Mitochondrial_Elongation_Factor_Substrate,"Tu translation elongation factor, mitochondrial",0.511,0.724,0.0016,0.802,2.08,0.961,0,0,1,0,0,0,None
+DRD2,ENSG00000149295,Imipridone_GPCR_OffTarget,dopamine receptor D2,0.21,0.38,0.9998,0.663,3.54,0.964,1,1,1,1,47,42,body weight gain; catalepsy; confusion; death from cocaine intoxication; decreased blood pressure
+DRD3,ENSG00000151577,Imipridone_GPCR_OffTarget,dopamine receptor D3,0.523,0.767,0.0029,0.92,0.76,0.957,1,1,1,1,9,9,Facilitate reward reinforcement; Severe akathisia; adverse events; cognitive impairment; extrapyramidal symptoms

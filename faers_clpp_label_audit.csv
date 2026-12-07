@@ -1,0 +1,6 @@
+drug,brand,dailymed_setid,dailymed_spl_published_date,has_boxed_warning,warn_qtc_arrhythmia,warn_qtc_body_mention,warn_cardiac_toxicity,warn_hypersensitivity,warn_hepatotoxicity,warn_myelosuppression,warn_peripheral_neuropathy,warn_cns_encephalopathy,warn_embryofetal,n_section5_subsections
+DORDAVIPRONE,MODEYSO,ad45b43e-fdef-47ad-9c34-055b41bdc576,"Jan 12, 2026",0,1,1,0,1,0,0,0,0,1,3
+VORASIDENIB,VORANIGO,31405fee-55b7-4857-987e-2724ee76be84,"Sep 17, 2026",0,0,0,0,0,1,0,0,0,1,2
+TEMOZOLOMIDE,TEMODAR,046a9011-3911-4d3f-a15f-fbb56d5aad56,"Mar 04, 2026",0,0,0,0,0,1,1,0,0,1,6
+LOMUSTINE,GLEOSTINE,3529fe2f-3c23-4862-bb20-b48026957082,"Nov 17, 2025",1,0,0,0,0,1,1,0,0,1,7
+BORTEZOMIB,VELCADE,1521d321-e724-4ffc-adad-34bf4f44fac7,"Sep 01, 2025",0,0,1,1,0,1,1,1,1,1,11

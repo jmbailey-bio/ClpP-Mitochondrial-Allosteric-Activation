@@ -1,0 +1,2171 @@
+{
+  "target": {
+    "gene": "CLPP",
+    "uniprot": "Q16740",
+    "refseq": "NM_006012.4",
+    "length_aa": 277
+  },
+  "corpus_size": 16,
+  "universal_core_ca_count": 154,
+  "universal_core_res_range": "75-245",
+  "rcsb_metadata": {
+    "1TG6": {
+      "title": "Crystallography and mutagenesis point to an essential role for the N-terminus of human mitochondrial ClpP",
+      "release_date": "2005-03-22",
+      "resolution_a": 2.1,
+      "method": "X-ray",
+      "pmid": "15522782",
+      "doi": "10.1016/j.jsb.2004.07.004",
+      "journal": "J Struct Biol",
+      "year": 2004,
+      "assemblies": [
+        {
+          "id": "1TG6-1",
+          "count": 7,
+          "details": "heptameric"
+        },
+        {
+          "id": "1TG6-2",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "9DW1": {
+      "title": "Human mitochondrial ClpP protease",
+      "release_date": "2025-10-15",
+      "resolution_a": 3.4,
+      "method": "EM",
+      "pmid": "41593052",
+      "doi": "10.1038/s41467-025-67010-1",
+      "journal": "Nat Commun",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9DW1-1",
+          "count": 7,
+          "details": "heptameric"
+        }
+      ]
+    },
+    "9XYJ": {
+      "title": "Human mitochondrial ClpP V62A variant",
+      "release_date": "2026-10-14",
+      "resolution_a": 3.2,
+      "method": "EM",
+      "pmid": "42946762",
+      "doi": "10.1038/s41467-026-78140-5",
+      "journal": "Nat Commun",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9XYJ-1",
+          "count": 7,
+          "details": "heptameric"
+        }
+      ]
+    },
+    "9PN7": {
+      "title": "Crystal structure of human mitochondrial ClpP protease C144R mutant",
+      "release_date": "2026-07-22",
+      "resolution_a": 3.02,
+      "method": "X-ray",
+      "pmid": "42928091",
+      "doi": "10.1038/s41467-026-77888-0",
+      "journal": "Nat Commun",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9PN7-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "9DW0": {
+      "title": "Human ClpX-bound ClpP",
+      "release_date": "2025-10-15",
+      "resolution_a": 2.8,
+      "method": "EM",
+      "pmid": "41593052",
+      "doi": "10.1038/s41467-025-67010-1",
+      "journal": "Nat Commun",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9DW0-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "9DW3": {
+      "title": "Human mitochondrial ClpP in complex with Bortezomib",
+      "release_date": "2025-10-15",
+      "resolution_a": 2.4,
+      "method": "EM",
+      "pmid": "41593052",
+      "doi": "10.1038/s41467-025-67010-1",
+      "journal": "Nat Commun",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9DW3-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "6DL7": {
+      "title": "Human mitochondrial ClpP in complex with ONC201 (TIC10)",
+      "release_date": "2019-05-08",
+      "resolution_a": 2.0,
+      "method": "X-ray",
+      "pmid": "31056398",
+      "doi": "10.1016/j.ccell.2019.03.014",
+      "journal": "Cancer Cell",
+      "year": 2019,
+      "assemblies": [
+        {
+          "id": "6DL7-1",
+          "count": 7,
+          "details": "heptameric"
+        }
+      ]
+    },
+    "7UVR": {
+      "title": "Crystal structure of human ClpP protease in complex with TR-65",
+      "release_date": "2023-01-11",
+      "resolution_a": 2.86,
+      "method": "X-ray",
+      "pmid": "36586405",
+      "doi": "10.1016/j.str.2022.12.002",
+      "journal": "Structure",
+      "year": 2023,
+      "assemblies": [
+        {
+          "id": "7UVR-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "9PNC": {
+      "title": "Crystal structure of human mitochondrial ClpP protease C144R mutant in complex with imipridone compound, TR-65",
+      "release_date": "2026-07-22",
+      "resolution_a": 2.7,
+      "method": "X-ray",
+      "pmid": "42928091",
+      "doi": "10.1038/s41467-026-77888-0",
+      "journal": "Nat Commun",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9PNC-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "7UVU": {
+      "title": "Crystal structure of human ClpP protease in complex with TR-107",
+      "release_date": "2023-01-11",
+      "resolution_a": 3.24,
+      "method": "X-ray",
+      "pmid": "36586405",
+      "doi": "10.1016/j.str.2022.12.002",
+      "journal": "Structure",
+      "year": 2023,
+      "assemblies": [
+        {
+          "id": "7UVU-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "9Z3C": {
+      "title": "Human ClpP with drug",
+      "release_date": "2026-09-16",
+      "resolution_a": 2.78,
+      "method": "X-ray",
+      "pmid": "42418817",
+      "doi": "10.1021/acs.jmedchem.6c00777",
+      "journal": "J Med Chem",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9Z3C-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "9XYH": {
+      "title": "Human mitochondrial ClpP in complex with OICR-18704 in the heptameric state",
+      "release_date": "2026-10-14",
+      "resolution_a": 3.4,
+      "method": "EM",
+      "pmid": "42946762",
+      "doi": "10.1038/s41467-026-78140-5",
+      "journal": "Nat Commun",
+      "year": 2026,
+      "assemblies": [
+        {
+          "id": "9XYH-1",
+          "count": 7,
+          "details": "heptameric"
+        }
+      ]
+    },
+    "9KUF": {
+      "title": "Cryo-EM structure of HsClpP bound to CLPP-2068",
+      "release_date": "2025-07-16",
+      "resolution_a": 2.45,
+      "method": "EM",
+      "pmid": "39935096",
+      "doi": "10.1021/acs.jmedchem.4c02016",
+      "journal": "J Med Chem",
+      "year": 2025,
+      "assemblies": [
+        {
+          "id": "9KUF-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "8HGK": {
+      "title": "Crystal structure of human ClpP in complex with ZK53",
+      "release_date": "2023-09-27",
+      "resolution_a": 1.9,
+      "method": "X-ray",
+      "pmid": "37923710",
+      "doi": "10.1038/s41467-023-42784-4",
+      "journal": "Nat Commun",
+      "year": 2023,
+      "assemblies": [
+        {
+          "id": "8HGK-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "7WH5": {
+      "title": "Crystal structure of human ClpP in complex with ZG180",
+      "release_date": "2022-11-16",
+      "resolution_a": 2.13,
+      "method": "X-ray",
+      "pmid": "36376309",
+      "doi": "10.1038/s41467-022-34753-0",
+      "journal": "Nat Commun",
+      "year": 2022,
+      "assemblies": [
+        {
+          "id": "7WH5-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    },
+    "8YLB": {
+      "title": "Cocrystal structures of agonists compound 1 with HsClpP",
+      "release_date": "2024-05-15",
+      "resolution_a": 2.15,
+      "method": "X-ray",
+      "pmid": "38620134",
+      "doi": "10.1021/acs.jmedchem.4c00338",
+      "journal": "J Med Chem",
+      "year": 2024,
+      "assemblies": [
+        {
+          "id": "8YLB-1",
+          "count": 14,
+          "details": "tetradecameric"
+        }
+      ]
+    }
+  },
+  "sasa_convergence_160_vs_960": {
+    "max_abs_diff_a2": 11.36,
+    "max_rel_diff_pct": 2.054,
+    "max_voronoi_closure_err_a2": 0.0,
+    "per_structure": [
+      {
+        "pdb_id": "1TG6",
+        "ligand_ccd": "FME",
+        "rep_inst": "U-2:1101",
+        "bsa_160_a2": 277.84,
+        "bsa_960_a2": 283.67,
+        "abs_diff_a2": 5.83,
+        "rel_diff_pct": 2.054,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "9DW3",
+        "ligand_ccd": "BO2",
+        "rep_inst": "S:1001",
+        "bsa_160_a2": 432.01,
+        "bsa_960_a2": 434.0,
+        "abs_diff_a2": 1.99,
+        "rel_diff_pct": 0.458,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "6DL7",
+        "ligand_ccd": "ONC",
+        "rep_inst": "J:301",
+        "bsa_160_a2": 517.98,
+        "bsa_960_a2": 515.02,
+        "abs_diff_a2": 2.97,
+        "rel_diff_pct": 0.576,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "7UVR",
+        "ligand_ccd": "PJF",
+        "rep_inst": "L-2:301",
+        "bsa_160_a2": 569.92,
+        "bsa_960_a2": 561.56,
+        "abs_diff_a2": 8.36,
+        "rel_diff_pct": 1.49,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "9PNC",
+        "ligand_ccd": "PJF",
+        "rep_inst": "AA:301",
+        "bsa_160_a2": 577.14,
+        "bsa_960_a2": 575.06,
+        "abs_diff_a2": 2.08,
+        "rel_diff_pct": 0.362,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "7UVU",
+        "ligand_ccd": "OY9",
+        "rep_inst": "I:301",
+        "bsa_160_a2": 547.55,
+        "bsa_960_a2": 543.76,
+        "abs_diff_a2": 3.79,
+        "rel_diff_pct": 0.697,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "9Z3C",
+        "ligand_ccd": "A1CZ5",
+        "rep_inst": "L:301",
+        "bsa_160_a2": 558.76,
+        "bsa_960_a2": 556.5,
+        "abs_diff_a2": 2.26,
+        "rel_diff_pct": 0.406,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "9XYH",
+        "ligand_ccd": "A1CRQ",
+        "rep_inst": "H:301",
+        "bsa_160_a2": 528.25,
+        "bsa_960_a2": 526.96,
+        "abs_diff_a2": 1.29,
+        "rel_diff_pct": 0.244,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "9KUF",
+        "ligand_ccd": "A1EG3",
+        "rep_inst": "AA:301",
+        "bsa_160_a2": 582.47,
+        "bsa_960_a2": 582.38,
+        "abs_diff_a2": 0.09,
+        "rel_diff_pct": 0.015,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "8HGK",
+        "ligand_ccd": "ZLL",
+        "rep_inst": "Z:301",
+        "bsa_160_a2": 502.47,
+        "bsa_960_a2": 501.42,
+        "abs_diff_a2": 1.05,
+        "rel_diff_pct": 0.209,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "7WH5",
+        "ligand_ccd": "9DF",
+        "rep_inst": "AA:301",
+        "bsa_160_a2": 586.91,
+        "bsa_960_a2": 598.26,
+        "abs_diff_a2": 11.36,
+        "rel_diff_pct": 1.898,
+        "voronoi_closure_err_a2": 0.0
+      },
+      {
+        "pdb_id": "8YLB",
+        "ligand_ccd": "A1LZA",
+        "rep_inst": "W:301",
+        "bsa_160_a2": 497.87,
+        "bsa_960_a2": 494.86,
+        "abs_diff_a2": 3.01,
+        "rel_diff_pct": 0.608,
+        "voronoi_closure_err_a2": 0.0
+      }
+    ]
+  },
+  "monomer_vs_oligomer_ablation": [
+    {
+      "pdb_id": "1TG6",
+      "ligand_ccd": "FME",
+      "mod_class": "ActiveSite_PeptideMimic",
+      "bsa_oligomer_a2": 277.08,
+      "bsa_monomer_a_only_a2": 277.08,
+      "missed_inter_subunit_bsa_a2": 0.0,
+      "pct_missed_by_monomer": 0.0,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "9DW3",
+      "ligand_ccd": "BO2",
+      "mod_class": "Orthosteric_ActiveSite",
+      "bsa_oligomer_a2": 431.98,
+      "bsa_monomer_a_only_a2": 431.98,
+      "missed_inter_subunit_bsa_a2": 0.0,
+      "pct_missed_by_monomer": 0.0,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "6DL7",
+      "ligand_ccd": "ONC",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 517.68,
+      "bsa_monomer_a_only_a2": 328.75,
+      "missed_inter_subunit_bsa_a2": 188.93,
+      "pct_missed_by_monomer": 36.5,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "7UVR",
+      "ligand_ccd": "PJF",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 569.7,
+      "bsa_monomer_a_only_a2": 374.25,
+      "missed_inter_subunit_bsa_a2": 195.45,
+      "pct_missed_by_monomer": 34.31,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "9PNC",
+      "ligand_ccd": "PJF",
+      "mod_class": "HPocket_Activator_Rescue",
+      "bsa_oligomer_a2": 577.22,
+      "bsa_monomer_a_only_a2": 379.85,
+      "missed_inter_subunit_bsa_a2": 197.37,
+      "pct_missed_by_monomer": 34.19,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "7UVU",
+      "ligand_ccd": "OY9",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 546.97,
+      "bsa_monomer_a_only_a2": 357.63,
+      "missed_inter_subunit_bsa_a2": 189.34,
+      "pct_missed_by_monomer": 34.62,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "9Z3C",
+      "ligand_ccd": "A1CZ5",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 558.67,
+      "bsa_monomer_a_only_a2": 361.45,
+      "missed_inter_subunit_bsa_a2": 197.22,
+      "pct_missed_by_monomer": 35.3,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "9XYH",
+      "ligand_ccd": "A1CRQ",
+      "mod_class": "HPocket_Inhibitor_Heptamer",
+      "bsa_oligomer_a2": 523.34,
+      "bsa_monomer_a_only_a2": 294.76,
+      "missed_inter_subunit_bsa_a2": 228.58,
+      "pct_missed_by_monomer": 43.68,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "9KUF",
+      "ligand_ccd": "A1EG3",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 582.07,
+      "bsa_monomer_a_only_a2": 363.86,
+      "missed_inter_subunit_bsa_a2": 218.21,
+      "pct_missed_by_monomer": 37.49,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "8HGK",
+      "ligand_ccd": "ZLL",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 502.13,
+      "bsa_monomer_a_only_a2": 314.8,
+      "missed_inter_subunit_bsa_a2": 187.33,
+      "pct_missed_by_monomer": 37.31,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "7WH5",
+      "ligand_ccd": "9DF",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 587.98,
+      "bsa_monomer_a_only_a2": 364.89,
+      "missed_inter_subunit_bsa_a2": 223.09,
+      "pct_missed_by_monomer": 37.94,
+      "bsa_other_chains_a2": 0.0
+    },
+    {
+      "pdb_id": "8YLB",
+      "ligand_ccd": "A1LZA",
+      "mod_class": "HPocket_Activator",
+      "bsa_oligomer_a2": 499.0,
+      "bsa_monomer_a_only_a2": 309.92,
+      "missed_inter_subunit_bsa_a2": 189.08,
+      "pct_missed_by_monomer": 37.89,
+      "bsa_other_chains_a2": 0.0
+    }
+  ],
+  "consensus_hpocket_residues": [
+    {
+      "resseq": 75,
+      "label": "Ile75",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 5,
+      "mean_bsa_a2": 13.4
+    },
+    {
+      "resseq": 78,
+      "label": "Arg78",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 31.77
+    },
+    {
+      "resseq": 79,
+      "label": "Leu79",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 24.32
+    },
+    {
+      "resseq": 82,
+      "label": "Glu82",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 45.65
+    },
+    {
+      "resseq": 84,
+      "label": "Ile84",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 22.74
+    },
+    {
+      "resseq": 100,
+      "label": "Ile100",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 19.35
+    },
+    {
+      "resseq": 101,
+      "label": "Ala101",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 8,
+      "mean_bsa_a2": 12.73
+    },
+    {
+      "resseq": 104,
+      "label": "Leu104",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 58.4
+    },
+    {
+      "resseq": 105,
+      "label": "Phe105",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 29.68
+    },
+    {
+      "resseq": 107,
+      "label": "Gln107",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 9,
+      "mean_bsa_a2": 16.29
+    },
+    {
+      "resseq": 108,
+      "label": "Ser108",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 25.66
+    },
+    {
+      "resseq": 116,
+      "label": "His116",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 37.06
+    },
+    {
+      "resseq": 118,
+      "label": "Tyr118",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 43.76
+    },
+    {
+      "resseq": 135,
+      "label": "Thr135",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 21.01
+    },
+    {
+      "resseq": 138,
+      "label": "Tyr138",
+      "dominant_subunit": "Subunit_B",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 45.63
+    },
+    {
+      "resseq": 146,
+      "label": "Trp146",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 53.46
+    },
+    {
+      "resseq": 148,
+      "label": "Val148",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 23.07
+    },
+    {
+      "resseq": 170,
+      "label": "Leu170",
+      "dominant_subunit": "Subunit_A",
+      "n_complexes_of_10": 10,
+      "mean_bsa_a2": 21.09
+    }
+  ],
+  "c144r_rescue_audit": {
+    "9PN7_C144R_apo": {
+      "resolution_a": 3.02,
+      "oligomeric_state": "Tetradecamer",
+      "core_rmsd_vs_1tg6_a": 0.67,
+      "ser153_his178_a": 7.33,
+      "his178_asp227_a": 4.86,
+      "triad_status": "Distorted",
+      "axial_collar75_diam_a": 32.83,
+      "ring_height_a": 39.78,
+      "gate_57_74_resolved": 9.0,
+      "handle_180_204_resolved": 14.0
+    },
+    "9PNC_C144R_TR65": {
+      "resolution_a": 2.7,
+      "oligomeric_state": "Tetradecamer",
+      "core_rmsd_vs_1tg6_a": 0.66,
+      "ser153_his178_a": 8.66,
+      "his178_asp227_a": 4.81,
+      "triad_status": "Distorted",
+      "axial_collar75_diam_a": 34.52,
+      "ring_height_a": 40.76,
+      "gate_57_74_resolved": 0.9,
+      "handle_180_204_resolved": 16.4,
+      "bsa_total_a2": 577.22,
+      "pct_bsa_subunit_b": 39.7,
+      "jaccard_vs_6dl7": 0.895,
+      "arg144_to_tr65_min_dist_a": 4.37
+    },
+    "7UVR_WT_TR65": {
+      "resolution_a": 2.86,
+      "core_rmsd_vs_1tg6_a": 0.65,
+      "ser153_his178_a": 8.17,
+      "his178_asp227_a": 4.69,
+      "triad_status": "Distorted",
+      "axial_collar75_diam_a": 34.52,
+      "ring_height_a": 40.66,
+      "bsa_total_a2": 569.7,
+      "pct_bsa_subunit_b": 39.8,
+      "cys144_to_tr65_min_dist_a": 6.17
+    },
+    "deltas_9PNC_minus_9PN7": {
+      "delta_ser153_his178_a": 1.33,
+      "delta_his178_asp227_a": -0.05,
+      "delta_axial_collar75_a": 1.69,
+      "delta_ring_height_a": 0.98,
+      "delta_gate_57_74_resolved": -8.1,
+      "delta_handle_180_204_resolved": 2.4,
+      "delta_core_rmsd_a": -0.01,
+      "delta_tr65_bsa_9PNC_minus_7UVR_a2": 7.52
+    }
+  },
+  "heptamer_vs_tetradecamer_audit": {
+    "true_heptamers": [
+      "9DW1",
+      "9XYJ",
+      "9XYH"
+    ],
+    "heptamer_mean_collar75_a": 31.89,
+    "heptamer_mean_core_rmsd_a": 0.85,
+    "heptamer_mean_handle_resolved": 11.6,
+    "activator_hpocket_pdbs": [
+      "6DL7",
+      "7UVR",
+      "9PNC",
+      "7UVU",
+      "9Z3C",
+      "9KUF",
+      "8HGK",
+      "7WH5",
+      "8YLB"
+    ],
+    "activator_mean_bsa_a2": 549.05,
+    "activator_mean_pct_buried": 87.4,
+    "activator_mean_pct_sub_b": 41.7,
+    "activator_mean_collar75_a": 34.4,
+    "activator_mean_core_rmsd_a": 0.67,
+    "9XYH_inhibitor_bsa_a2": 523.34,
+    "9XYH_inhibitor_pct_buried": 75.3,
+    "9XYH_inhibitor_pct_sub_b": 46.5,
+    "9XYH_inhibitor_jaccard_vs_6dl7": 0.762,
+    "9XYH_inhibitor_stoichiometry": "2/7",
+    "9XYH_unique_contacts": [
+      "SA:Leu245",
+      "SB:Gln102",
+      "SB:Leu80",
+      "SB:Leu98"
+    ]
+  },
+  "per_structure_geometry_details": {
+    "1TG6": {
+      "n_term_first_min": 57,
+      "gate_min_res_used": 57,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.62,
+      "triad_ca178_227_a": 4.86,
+      "triad_ca178_227_min_a": 4.79,
+      "triad_ca178_227_max_a": 4.91
+    },
+    "9DW1": {
+      "n_term_first_min": 58,
+      "gate_min_res_used": 73,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.84,
+      "triad_ca178_227_a": 5.82,
+      "triad_ca178_227_min_a": 5.65,
+      "triad_ca178_227_max_a": 6.0
+    },
+    "9XYJ": {
+      "n_term_first_min": 69,
+      "gate_min_res_used": 74,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 19.2,
+      "triad_ca178_227_a": 5.97,
+      "triad_ca178_227_min_a": 5.76,
+      "triad_ca178_227_max_a": 6.36
+    },
+    "9PN7": {
+      "n_term_first_min": 57,
+      "gate_min_res_used": 73,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.63,
+      "triad_ca178_227_a": 5.81,
+      "triad_ca178_227_min_a": 5.71,
+      "triad_ca178_227_max_a": 5.95
+    },
+    "9DW0": {
+      "n_term_first_min": 58,
+      "gate_min_res_used": 58,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.94,
+      "triad_ca178_227_a": 5.85,
+      "triad_ca178_227_min_a": 5.65,
+      "triad_ca178_227_max_a": 5.97
+    },
+    "9DW3": {
+      "n_term_first_min": 59,
+      "gate_min_res_used": 73,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.73,
+      "triad_ca178_227_a": 4.94,
+      "triad_ca178_227_min_a": 4.94,
+      "triad_ca178_227_max_a": 4.94
+    },
+    "6DL7": {
+      "n_term_first_min": 57,
+      "gate_min_res_used": 58,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.68,
+      "triad_ca178_227_a": 5.83,
+      "triad_ca178_227_min_a": 5.76,
+      "triad_ca178_227_max_a": 5.89
+    },
+    "7UVR": {
+      "n_term_first_min": 58,
+      "gate_min_res_used": 58,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.82,
+      "triad_ca178_227_a": 5.76,
+      "triad_ca178_227_min_a": 5.54,
+      "triad_ca178_227_max_a": 6.01
+    },
+    "9PNC": {
+      "n_term_first_min": 74,
+      "gate_min_res_used": 74,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.8,
+      "triad_ca178_227_a": 5.9,
+      "triad_ca178_227_min_a": 5.72,
+      "triad_ca178_227_max_a": 6.02
+    },
+    "7UVU": {
+      "n_term_first_min": 58,
+      "gate_min_res_used": 58,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.79,
+      "triad_ca178_227_a": 5.85,
+      "triad_ca178_227_min_a": 5.62,
+      "triad_ca178_227_max_a": 6.04
+    },
+    "9Z3C": {
+      "n_term_first_min": 57,
+      "gate_min_res_used": 72,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.87,
+      "triad_ca178_227_a": 5.95,
+      "triad_ca178_227_min_a": 5.84,
+      "triad_ca178_227_max_a": 6.08
+    },
+    "9XYH": {
+      "n_term_first_min": 69,
+      "gate_min_res_used": 74,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 19.53,
+      "triad_ca178_227_a": 6.29,
+      "triad_ca178_227_min_a": 5.98,
+      "triad_ca178_227_max_a": 6.44
+    },
+    "9KUF": {
+      "n_term_first_min": 59,
+      "gate_min_res_used": 72,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.02,
+      "triad_ca178_227_a": 5.2,
+      "triad_ca178_227_min_a": 5.06,
+      "triad_ca178_227_max_a": 5.35
+    },
+    "8HGK": {
+      "n_term_first_min": 57,
+      "gate_min_res_used": 58,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.75,
+      "triad_ca178_227_a": 5.97,
+      "triad_ca178_227_min_a": 5.96,
+      "triad_ca178_227_max_a": 5.98
+    },
+    "7WH5": {
+      "n_term_first_min": 57,
+      "gate_min_res_used": 73,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.86,
+      "triad_ca178_227_a": 5.96,
+      "triad_ca178_227_min_a": 5.91,
+      "triad_ca178_227_max_a": 5.99
+    },
+    "8YLB": {
+      "n_term_first_min": 58,
+      "gate_min_res_used": 72,
+      "collar_res_used": 75,
+      "collar_res_label": "Ile75",
+      "innermost_75_82_res": 77,
+      "c144_to_s153_ca_a": 18.76,
+      "triad_ca178_227_a": 5.84,
+      "triad_ca178_227_min_a": 5.73,
+      "triad_ca178_227_max_a": 5.96
+    }
+  },
+  "cross_species_conservation": {
+    "Human": {
+      "accession": "Q16740",
+      "organism": "Homo sapiens (mitochondrial)",
+      "source": "EBI_Proteins_UniProtKB",
+      "triad_anchor": "S153/H178/D227",
+      "global_mature_57_250_identity_pct": 100.0,
+      "global_identical_of_194": 194,
+      "hpocket_identity_pct": 100.0,
+      "hpocket_identical": "18/18",
+      "triad_identity_pct": 100.0,
+      "divergent_hpocket_residues": []
+    },
+    "Mouse": {
+      "accession": "O88696",
+      "organism": "Mus musculus (mitochondrial)",
+      "source": "EBI_Proteins_UniProtKB",
+      "triad_anchor": "S149/H174/D223",
+      "global_mature_57_250_identity_pct": 99.5,
+      "global_identical_of_194": 193,
+      "hpocket_identity_pct": 100.0,
+      "hpocket_identical": "18/18",
+      "triad_identity_pct": 100.0,
+      "divergent_hpocket_residues": []
+    },
+    "E_coli": {
+      "accession": "P0A6G7",
+      "organism": "Escherichia coli K-12",
+      "source": "EBI_Proteins_UniProtKB",
+      "triad_anchor": "S111/H136/D185",
+      "global_mature_57_250_identity_pct": 55.7,
+      "global_identical_of_194": 108,
+      "hpocket_identity_pct": 55.6,
+      "hpocket_identical": "10/18",
+      "triad_identity_pct": 100.0,
+      "divergent_hpocket_residues": [
+        "I84V",
+        "I100V",
+        "Q107E",
+        "S108A",
+        "H116Y",
+        "Y138F",
+        "W146I",
+        "V148M"
+      ]
+    },
+    "S_aureus": {
+      "accession": "Q2G036",
+      "organism": "Staphylococcus aureus NCTC 8325",
+      "source": "EBI_Proteins_UniProtKB",
+      "triad_anchor": "S98/H123/D172",
+      "global_mature_57_250_identity_pct": 53.1,
+      "global_identical_of_194": 103,
+      "hpocket_identity_pct": 55.6,
+      "hpocket_identical": "10/18",
+      "triad_identity_pct": 100.0,
+      "divergent_hpocket_residues": [
+        "E82D",
+        "I100V",
+        "A101S",
+        "S108A",
+        "H116Y",
+        "Y138H",
+        "W146I",
+        "V148I"
+      ]
+    },
+    "M_tuberculosis": {
+      "accession": "P9WPC5",
+      "organism": "Mycobacterium tuberculosis ClpP1",
+      "source": "EBI_Proteins_UniProtKB",
+      "triad_anchor": "S98/H123/D172",
+      "global_mature_57_250_identity_pct": 43.8,
+      "global_identical_of_194": 85,
+      "hpocket_identity_pct": 50.0,
+      "hpocket_identical": "9/18",
+      "triad_identity_pct": 100.0,
+      "divergent_hpocket_residues": [
+        "I75V",
+        "I100C",
+        "F105L",
+        "Q107A",
+        "S108A",
+        "H116S",
+        "Y138-",
+        "W146Y",
+        "V148M"
+      ]
+    },
+    "B_subtilis": {
+      "accession": "P80244",
+      "organism": "Bacillus subtilis 168",
+      "source": "EBI_Proteins_UniProtKB",
+      "triad_anchor": "S98/H123/D172",
+      "global_mature_57_250_identity_pct": 55.7,
+      "global_identical_of_194": 108,
+      "hpocket_identity_pct": 50.0,
+      "hpocket_identical": "9/18",
+      "triad_identity_pct": 100.0,
+      "divergent_hpocket_residues": [
+        "E82D",
+        "I100V",
+        "A101S",
+        "Q107A",
+        "S108A",
+        "H116S",
+        "Y138F",
+        "W146I",
+        "V148I"
+      ]
+    }
+  },
+  "clinvar_3d_audit": {
+    "total_single_gene_records": 217,
+    "n_benign_lb_all_records": 117,
+    "n_benign_lb_non_missense_records": 117,
+    "n_benign_lb_missense_variants": 0,
+    "resolved_3d_res_range": "57-261",
+    "unique_missense_variants": 80,
+    "unique_missense_residues": 67,
+    "variant_level_stats": {
+      "level": "variant_level",
+      "n_total": {
+        "Pathogenic_LP": 8,
+        "Benign_LB": 0,
+        "VUS": 68
+      },
+      "n_resolved_3d": {
+        "Pathogenic_LP": 8,
+        "Benign_LB": 0,
+        "VUS": 39
+      },
+      "resolved_3d_res_range": "57-261",
+      "primary_prespecified_test": {
+        "name": "3D_resolved_domain_enrichment_PLP_vs_VUS (57-261)",
+        "test_tier": "primary_prespecified",
+        "table_2x2": [
+          [
+            8,
+            0
+          ],
+          [
+            39,
+            29
+          ]
+        ],
+        "plp_in_3d_pct": 100.0,
+        "vus_in_3d_pct": 57.4,
+        "odds_ratio_str": "Inf",
+        "fisher_p": 0.020794904595182826
+      },
+      "mature_core_57_250_sensitivity": {
+        "name": "Mature_core_57_250_enrichment_PLP_vs_VUS",
+        "table_2x2": [
+          [
+            8,
+            0
+          ],
+          [
+            37,
+            31
+          ]
+        ],
+        "plp_in_mature_core_pct": 100.0,
+        "vus_in_mature_core_pct": 54.4,
+        "odds_ratio_str": "Inf",
+        "fisher_p": 0.01812552531100362
+      },
+      "globular_core_enrichment_plp_vs_vus": {
+        "table_2x2": [
+          [
+            8,
+            0
+          ],
+          [
+            39,
+            29
+          ]
+        ],
+        "plp_in_core_pct": 100.0,
+        "vus_in_core_pct": 57.4,
+        "odds_ratio_str": "Inf",
+        "fisher_p": 0.020794904595182826
+      },
+      "exploratory_secondary_note": "All 3D spatial proximity metrics (H-pocket, catalytic triad, oligomer interfaces, handle, functional axis) are exploratory secondary tests with BH-FDR correction applied within each comparison family (18 tests: 6 metrics x [MWU, Fisher<=5A, Fisher<=8A]).",
+      "metrics": {
+        "dist_triad_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 10.76,
+          "vus_median_a": 11.18,
+          "bg_core_median_a": 13.7,
+          "mwu_plp_vs_vus_p": 0.9098240717892541,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                6,
+                33
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.5710337894792428,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                15,
+                24
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.04201882674159191,
+            "bh_fdr_q": 0.4396
+          },
+          "mwu_plp_vs_bg_p": 0.19093609687778146,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                22,
+                166
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.6009036448384993,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                42,
+                146
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.20577669650951863,
+            "bh_fdr_q": 0.926
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 1.0,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.926
+        },
+        "dist_hpocket_onc_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 7.89,
+          "vus_median_a": 14.87,
+          "bg_core_median_a": 12.69,
+          "mwu_plp_vs_vus_p": 0.05074502005038158,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                38
+              ]
+            ],
+            "or": 5.43,
+            "p": 0.3145235892691952,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                7,
+                32
+              ]
+            ],
+            "or": 4.57,
+            "p": 0.0732704272162443,
+            "bh_fdr_q": 0.4396
+          },
+          "mwu_plp_vs_bg_p": 0.14648987218511894,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                16,
+                172
+              ]
+            ],
+            "or": 1.54,
+            "p": 0.52277730196929,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                43,
+                145
+              ]
+            ],
+            "or": 3.37,
+            "p": 0.09572702333092284,
+            "bh_fdr_q": 0.926
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 0.4396,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.926
+        },
+        "dist_any_olig_iface_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 4.01,
+          "vus_median_a": 4.79,
+          "bg_core_median_a": 5.2,
+          "mwu_plp_vs_vus_p": 0.8208014010899297,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                22,
+                17
+              ]
+            ],
+            "or": 1.29,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                7,
+                1
+              ],
+              [
+                32,
+                7
+              ]
+            ],
+            "or": 1.53,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_bg_p": 0.5627762166014612,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                91,
+                97
+              ]
+            ],
+            "or": 1.78,
+            "p": 0.4911477494284103,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                7,
+                1
+              ],
+              [
+                145,
+                43
+              ]
+            ],
+            "or": 2.08,
+            "p": 0.6862696358961577,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 1.0,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.9833
+        },
+        "dist_opposing_ring_iface_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 19.77,
+          "vus_median_a": 15.38,
+          "bg_core_median_a": 20.13,
+          "mwu_plp_vs_vus_p": 0.5149109904217066,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                6,
+                33
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.5710337894792428,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                10,
+                29
+              ]
+            ],
+            "or": 0.41,
+            "p": 0.659322605746764,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_bg_p": 0.8002978987645312,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                21,
+                167
+              ]
+            ],
+            "or": 0.0,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                33,
+                155
+              ]
+            ],
+            "or": 0.67,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 1.0,
+          "mwu_plp_vs_bg_bh_fdr_q": 1.0
+        },
+        "dist_handle_180_204_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 8.88,
+          "vus_median_a": 10.28,
+          "bg_core_median_a": 11.52,
+          "mwu_plp_vs_vus_p": 0.8205409893644382,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                12,
+                27
+              ]
+            ],
+            "or": 0.32,
+            "p": 0.41332698080546626,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                17,
+                22
+              ]
+            ],
+            "or": 1.29,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_bg_p": 0.40576450338727843,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                42,
+                146
+              ]
+            ],
+            "or": 0.5,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                63,
+                125
+              ]
+            ],
+            "or": 1.98,
+            "p": 0.4488183856140106,
+            "bh_fdr_q": 0.9833
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 1.0,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.9833
+        },
+        "min_dist_functional_axis_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 7.65,
+          "vus_median_a": 7.07,
+          "bg_core_median_a": 7.57,
+          "mwu_plp_vs_vus_p": 0.5333407371227352,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                12,
+                27
+              ]
+            ],
+            "or": 0.32,
+            "p": 0.41332698080546626,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                27,
+                12
+              ]
+            ],
+            "or": 0.74,
+            "p": 0.6974148763730372,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_bg_p": 0.9873060719587649,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                53,
+                135
+              ]
+            ],
+            "or": 0.36,
+            "p": 0.44897112164672703,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                105,
+                83
+              ]
+            ],
+            "or": 1.32,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 1.0,
+          "mwu_plp_vs_bg_bh_fdr_q": 1.0
+        }
+      }
+    },
+    "unique_residue_level_stats": {
+      "level": "unique_residue_level",
+      "n_total": {
+        "Pathogenic_LP": 8,
+        "Benign_LB": 0,
+        "VUS": 55
+      },
+      "n_resolved_3d": {
+        "Pathogenic_LP": 8,
+        "Benign_LB": 0,
+        "VUS": 32
+      },
+      "resolved_3d_res_range": "57-261",
+      "primary_prespecified_test": {
+        "name": "3D_resolved_domain_enrichment_PLP_vs_VUS (57-261)",
+        "test_tier": "primary_prespecified",
+        "table_2x2": [
+          [
+            8,
+            0
+          ],
+          [
+            32,
+            23
+          ]
+        ],
+        "plp_in_3d_pct": 100.0,
+        "vus_in_3d_pct": 58.2,
+        "odds_ratio_str": "Inf",
+        "fisher_p": 0.022515788789080008
+      },
+      "mature_core_57_250_sensitivity": {
+        "name": "Mature_core_57_250_enrichment_PLP_vs_VUS",
+        "table_2x2": [
+          [
+            8,
+            0
+          ],
+          [
+            30,
+            25
+          ]
+        ],
+        "plp_in_mature_core_pct": 100.0,
+        "vus_in_mature_core_pct": 54.5,
+        "odds_ratio_str": "Inf",
+        "fisher_p": 0.01762290801577144
+      },
+      "globular_core_enrichment_plp_vs_vus": {
+        "table_2x2": [
+          [
+            8,
+            0
+          ],
+          [
+            32,
+            23
+          ]
+        ],
+        "plp_in_core_pct": 100.0,
+        "vus_in_core_pct": 58.2,
+        "odds_ratio_str": "Inf",
+        "fisher_p": 0.022515788789080008
+      },
+      "exploratory_secondary_note": "All 3D spatial proximity metrics (H-pocket, catalytic triad, oligomer interfaces, handle, functional axis) are exploratory secondary tests with BH-FDR correction applied within each comparison family (18 tests: 6 metrics x [MWU, Fisher<=5A, Fisher<=8A]).",
+      "metrics": {
+        "dist_triad_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 10.76,
+          "vus_median_a": 10.95,
+          "bg_core_median_a": 13.7,
+          "mwu_plp_vs_vus_p": 0.9865100968974436,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                5,
+                27
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.562801668064826,
+            "bh_fdr_q": 0.8434
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                13,
+                19
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.037319052798928956,
+            "bh_fdr_q": 0.6717
+          },
+          "mwu_plp_vs_bg_p": 0.19093609687778146,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                22,
+                166
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.6009036448384993,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                42,
+                146
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.20577669650951863,
+            "bh_fdr_q": 0.926
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 1.0,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.926
+        },
+        "dist_hpocket_onc_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 7.89,
+          "vus_median_a": 14.32,
+          "bg_core_median_a": 12.69,
+          "mwu_plp_vs_vus_p": 0.08792772507942787,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                31
+              ]
+            ],
+            "or": 4.43,
+            "p": 0.36410256410256403,
+            "bh_fdr_q": 0.8434
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                7,
+                25
+              ]
+            ],
+            "or": 3.57,
+            "p": 0.18224416366831228,
+            "bh_fdr_q": 0.8434
+          },
+          "mwu_plp_vs_bg_p": 0.14648987218511894,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                16,
+                172
+              ]
+            ],
+            "or": 1.54,
+            "p": 0.52277730196929,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                43,
+                145
+              ]
+            ],
+            "or": 3.37,
+            "p": 0.09572702333092284,
+            "bh_fdr_q": 0.926
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 0.7913,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.926
+        },
+        "dist_any_olig_iface_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 4.01,
+          "vus_median_a": 4.99,
+          "bg_core_median_a": 5.2,
+          "mwu_plp_vs_vus_p": 0.576889278183444,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                16,
+                16
+              ]
+            ],
+            "or": 1.67,
+            "p": 0.6983556983556982,
+            "bh_fdr_q": 0.8434
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                7,
+                1
+              ],
+              [
+                26,
+                6
+              ]
+            ],
+            "or": 1.62,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_bg_p": 0.5627762166014612,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                91,
+                97
+              ]
+            ],
+            "or": 1.78,
+            "p": 0.4911477494284103,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                7,
+                1
+              ],
+              [
+                145,
+                43
+              ]
+            ],
+            "or": 2.08,
+            "p": 0.6862696358961577,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 0.8434,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.9833
+        },
+        "dist_opposing_ring_iface_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 19.77,
+          "vus_median_a": 16.76,
+          "bg_core_median_a": 20.13,
+          "mwu_plp_vs_vus_p": 0.7028598842840329,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                4,
+                28
+              ]
+            ],
+            "or": 0.0,
+            "p": 0.5658168289747239,
+            "bh_fdr_q": 0.8434
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                8,
+                24
+              ]
+            ],
+            "or": 0.43,
+            "p": 0.6553380850594472,
+            "bh_fdr_q": 0.8434
+          },
+          "mwu_plp_vs_bg_p": 0.8002978987645312,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                0,
+                8
+              ],
+              [
+                21,
+                167
+              ]
+            ],
+            "or": 0.0,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                33,
+                155
+              ]
+            ],
+            "or": 0.67,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 0.8434,
+          "mwu_plp_vs_bg_bh_fdr_q": 1.0
+        },
+        "dist_handle_180_204_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 8.88,
+          "vus_median_a": 10.45,
+          "bg_core_median_a": 11.52,
+          "mwu_plp_vs_vus_p": 1.0,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                8,
+                24
+              ]
+            ],
+            "or": 0.43,
+            "p": 0.6553380850594472,
+            "bh_fdr_q": 0.8434
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                13,
+                19
+              ]
+            ],
+            "or": 1.46,
+            "p": 0.7024717024717024,
+            "bh_fdr_q": 0.8434
+          },
+          "mwu_plp_vs_bg_p": 0.40576450338727843,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                42,
+                146
+              ]
+            ],
+            "or": 0.5,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                4,
+                4
+              ],
+              [
+                63,
+                125
+              ]
+            ],
+            "or": 1.98,
+            "p": 0.4488183856140106,
+            "bh_fdr_q": 0.9833
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 1.0,
+          "mwu_plp_vs_bg_bh_fdr_q": 0.9833
+        },
+        "min_dist_functional_axis_a": {
+          "test_tier": "exploratory_secondary",
+          "plp_median_a": 7.65,
+          "vus_median_a": 7.01,
+          "bg_core_median_a": 7.57,
+          "mwu_plp_vs_vus_p": 0.48818966655762763,
+          "fisher_5a_plp_vs_vus": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                9,
+                23
+              ]
+            ],
+            "or": 0.37,
+            "p": 0.6525585534873461,
+            "bh_fdr_q": 0.8434
+          },
+          "fisher_8a_plp_vs_vus": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                23,
+                9
+              ]
+            ],
+            "or": 0.65,
+            "p": 0.6766797757509831,
+            "bh_fdr_q": 0.8434
+          },
+          "mwu_plp_vs_bg_p": 0.9873060719587649,
+          "fisher_5a_plp_vs_bg": {
+            "table": [
+              [
+                1,
+                7
+              ],
+              [
+                53,
+                135
+              ]
+            ],
+            "or": 0.36,
+            "p": 0.44897112164672703,
+            "bh_fdr_q": 0.9833
+          },
+          "fisher_8a_plp_vs_bg": {
+            "table": [
+              [
+                5,
+                3
+              ],
+              [
+                105,
+                83
+              ]
+            ],
+            "or": 1.32,
+            "p": 1.0,
+            "bh_fdr_q": 1.0
+          },
+          "mwu_plp_vs_vus_bh_fdr_q": 0.8434,
+          "mwu_plp_vs_bg_bh_fdr_q": 1.0
+        }
+      }
+    },
+    "pathogenic_lp_missense_list": [
+      {
+        "hgvs_p": "p.Ile100Thr",
+        "resseq": 100,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 15.72,
+        "dist_hpocket_onc_a": 3.91,
+        "dist_any_olig_iface_a": 3.5,
+        "dist_opposing_ring_iface_a": 23.25
+      },
+      {
+        "hgvs_p": "p.Tyr133His",
+        "resseq": 133,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 9.96,
+        "dist_hpocket_onc_a": 8.28,
+        "dist_any_olig_iface_a": 3.51,
+        "dist_opposing_ring_iface_a": 18.07
+      },
+      {
+        "hgvs_p": "p.Asp134His",
+        "resseq": 134,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 12.93,
+        "dist_hpocket_onc_a": 5.39,
+        "dist_any_olig_iface_a": 2.64,
+        "dist_opposing_ring_iface_a": 19.36
+      },
+      {
+        "hgvs_p": "p.Thr145Pro",
+        "resseq": 145,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 11.55,
+        "dist_hpocket_onc_a": 7.51,
+        "dist_any_olig_iface_a": 9.71,
+        "dist_opposing_ring_iface_a": 23.86
+      },
+      {
+        "hgvs_p": "p.Cys147Ser",
+        "resseq": 147,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 9.69,
+        "dist_hpocket_onc_a": 6.61,
+        "dist_any_olig_iface_a": 6.18,
+        "dist_opposing_ring_iface_a": 20.19
+      },
+      {
+        "hgvs_p": "p.Gly162Ser",
+        "resseq": 162,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 11.55,
+        "dist_hpocket_onc_a": 13.11,
+        "dist_any_olig_iface_a": 4.21,
+        "dist_opposing_ring_iface_a": 23.36
+      },
+      {
+        "hgvs_p": "p.Ile208Met",
+        "resseq": 208,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 9.52,
+        "dist_hpocket_onc_a": 14.31,
+        "dist_any_olig_iface_a": 3.82,
+        "dist_opposing_ring_iface_a": 14.34
+      },
+      {
+        "hgvs_p": "p.Glu221Lys",
+        "resseq": 221,
+        "region": "Globular_Core_75_250",
+        "resolved_in_3d": true,
+        "dist_triad_a": 8.14,
+        "dist_hpocket_onc_a": 27.58,
+        "dist_any_olig_iface_a": 7.79,
+        "dist_opposing_ring_iface_a": 7.79
+      }
+    ],
+    "high_risk_vus_5a": [
+      {
+        "hgvs_p": "p.Pro122Leu",
+        "resseq": 122,
+        "dist_hpocket_onc_a": 15.22,
+        "dist_triad_a": 3.95,
+        "dist_any_olig_iface_a": 4.4,
+        "is_consensus_hpocket": false
+      },
+      {
+        "hgvs_p": "p.Pro122Ser",
+        "resseq": 122,
+        "dist_hpocket_onc_a": 15.22,
+        "dist_triad_a": 3.95,
+        "dist_any_olig_iface_a": 4.4,
+        "is_consensus_hpocket": false
+      },
+      {
+        "hgvs_p": "p.Val148Met",
+        "resseq": 148,
+        "dist_hpocket_onc_a": 4.6,
+        "dist_triad_a": 11.81,
+        "dist_any_olig_iface_a": 3.68,
+        "is_consensus_hpocket": true
+      },
+      {
+        "hgvs_p": "p.Ser153Ile",
+        "resseq": 153,
+        "dist_hpocket_onc_a": 18.56,
+        "dist_triad_a": 0.0,
+        "dist_any_olig_iface_a": 9.28,
+        "is_consensus_hpocket": false
+      },
+      {
+        "hgvs_p": "p.His178Arg",
+        "resseq": 178,
+        "dist_hpocket_onc_a": 22.39,
+        "dist_triad_a": 0.0,
+        "dist_any_olig_iface_a": 5.15,
+        "is_consensus_hpocket": false
+      },
+      {
+        "hgvs_p": "p.Pro180Leu",
+        "resseq": 180,
+        "dist_hpocket_onc_a": 24.02,
+        "dist_triad_a": 3.77,
+        "dist_any_olig_iface_a": 2.96,
+        "is_consensus_hpocket": false
+      },
+      {
+        "hgvs_p": "p.Arg228His",
+        "resseq": 228,
+        "dist_hpocket_onc_a": 21.8,
+        "dist_triad_a": 1.33,
+        "dist_any_olig_iface_a": 5.45,
+        "is_consensus_hpocket": false
+      }
+    ]
+  }
+}

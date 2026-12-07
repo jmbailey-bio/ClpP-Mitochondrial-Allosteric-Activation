@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this study, code, or datasets, please cite it as below."
+title: "Bidirectional Inter-Subunit Allosteric Gating, Human Genetics, and Post-Approval Pharmacovigilance of Human Mitochondrial ClpP"
+type: dataset
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+    affiliation: "Independent Researcher"
+date-released: "2026-12-07"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/ClpP-Mitochondrial-Allosteric-Activation"
+keywords:
+  - ClpP
+  - mitochondrial protease
+  - allosteric gating
+  - dordaviprone
+  - ONC201
+  - OICR-18704
+  - Perrault syndrome
+  - FAERS pharmacovigilance
+  - Pfizer CNS MPO
+  - RDKit

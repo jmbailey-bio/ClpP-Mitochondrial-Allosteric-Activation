@@ -1,0 +1,81 @@
+clinvar_uid,hgvs_p,resseq,wt_aa,mut_aa,clin_class,germline_description,region,resolved_in_3d,dist_triad_a,dist_hpocket_onc_a,dist_same_ring_iface_a,dist_opposing_ring_iface_a,dist_any_olig_iface_a,dist_handle_180_204_a,min_dist_functional_axis_a,is_consensus_hpocket
+3834115,p.Trp2Leu,2,W,L,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+4940123,p.Pro3Ser,3,P,S,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+2483916,p.Gly4Glu,4,G,E,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+517633,p.Ile5Met,5,I,M,Conflicting,Conflicting classifications of pathogenicity,MTS_Signal_1_56,False,,,,,,,,False
+2197967,p.Gly8Ala,8,G,A,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1370265,p.Gly8Val,8,G,V,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1803648,p.Ala10Gly,10,A,G,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1301278,p.Ala10Ser,10,A,S,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+2285932,p.Arg11Trp,11,R,W,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1942387,p.Cys15Arg,15,C,R,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+4940124,p.Pro18Ser,18,P,S,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+3359469,p.Leu24Phe,24,L,F,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+4075569,p.Ala26Ser,26,A,S,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+4282055,p.His27Tyr,27,H,Y,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+3267840,p.Pro29Leu,29,P,L,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1705010,p.Pro29Ser,29,P,S,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1973126,p.Gln31His,31,Q,H,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+2467457,p.Arg32Trp,32,R,W,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1948054,p.Pro34Leu,34,P,L,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+505534,p.Pro34Ser,34,P,S,Conflicting,Conflicting classifications of pathogenicity,MTS_Signal_1_56,False,,,,,,,,False
+2545662,p.Arg36Gly,36,R,G,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+3383602,p.Leu38Pro,38,L,P,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+1478498,p.Gly41Arg,41,G,R,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+2558185,p.Gly41Ser,41,G,S,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+499916,p.Ala43Thr,43,A,T,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+3145955,p.Ala43Val,43,A,V,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+3363805,p.Arg46Leu,46,R,L,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+2442653,p.Ala50Thr,50,A,T,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+4989830,p.Arg54Pro,54,R,P,VUS,Uncertain significance,MTS_Signal_1_56,False,,,,,,,,False
+2430701,p.Pro57Ala,57,P,A,VUS,Uncertain significance,N_Term_Gate_57_74,True,28.26,14.87,4.38,26.14,4.38,26.14,14.87,False
+500291,p.Leu58Arg,58,L,R,Conflicting,Conflicting classifications of pathogenicity,N_Term_Gate_57_74,True,23.53,15.86,3.49,22.59,3.49,22.3,15.86,False
+3145956,p.Leu58Phe,58,L,F,VUS,Uncertain significance,N_Term_Gate_57_74,True,23.53,15.86,3.49,22.59,3.49,22.3,15.86,False
+1998987,p.Ile61Thr,61,I,T,VUS,Uncertain significance,N_Term_Gate_57_74,True,30.94,11.52,3.16,33.64,3.16,29.98,11.52,False
+1332812,p.Ile100Thr,100,I,T,Pathogenic_LP,Likely pathogenic,Globular_Core_75_250,True,15.72,3.91,3.5,23.25,3.5,13.51,3.91,True
+1203839,p.Pro114Ser,114,P,S,Conflicting,Conflicting classifications of pathogenicity,Globular_Core_75_250,True,21.75,6.83,8.37,34.47,8.37,25.15,6.83,False
+3388641,p.Ile115Phe,115,I,F,VUS,Uncertain significance,Globular_Core_75_250,True,17.94,6.95,9.01,30.7,9.01,21.9,6.95,False
+3029167,p.Ile119Val,119,I,V,VUS,Uncertain significance,Globular_Core_75_250,True,7.94,7.65,7.45,20.14,7.45,13.5,7.65,False
+2543569,p.Pro122Leu,122,P,L,VUS,Uncertain significance,Globular_Core_75_250,True,3.95,15.22,4.4,12.74,4.4,10.72,3.95,False
+4230112,p.Pro122Ser,122,P,S,VUS,Uncertain significance,Globular_Core_75_250,True,3.95,15.22,4.4,12.74,4.4,10.72,3.95,False
+1352017,p.Ala128Thr,128,A,T,VUS,Uncertain significance,Globular_Core_75_250,True,10.26,10.36,4.79,15.72,4.79,8.63,10.26,False
+3257209,p.Ile132Thr,132,I,T,VUS,Uncertain significance,Globular_Core_75_250,True,10.72,7.57,5.55,19.99,5.55,10.62,7.57,False
+4940125,p.Tyr133His,133,Y,H,Pathogenic_LP,Likely pathogenic,Globular_Core_75_250,True,9.96,8.28,3.51,18.07,3.51,7.22,8.28,False
+3601043,p.Asp134His,134,D,H,Pathogenic_LP,Likely pathogenic,Globular_Core_75_250,True,12.93,5.39,2.64,19.36,2.64,6.38,5.39,False
+2264592,p.Ile139Thr,139,I,T,VUS,Uncertain significance,Globular_Core_75_250,True,18.67,6.14,4.31,28.27,4.31,16.01,6.14,False
+55868,p.Thr145Pro,145,T,P,Pathogenic_LP,Pathogenic,Globular_Core_75_250,True,11.55,7.51,9.71,23.86,9.71,16.97,7.51,False
+869195,p.Cys147Ser,147,C,S,Pathogenic_LP,Likely pathogenic,Globular_Core_75_250,True,9.69,6.61,6.18,20.19,6.18,10.53,6.61,False
+500689,p.Val148Met,148,V,M,VUS,Uncertain significance,Globular_Core_75_250,True,11.81,4.6,3.68,20.47,3.68,10.28,4.6,True
+4855312,p.Gln150His,150,Q,H,VUS,Uncertain significance,Globular_Core_75_250,True,7.31,10.46,3.83,13.66,3.83,7.09,7.31,False
+3493861,p.Ser153Ile,153,S,I,VUS,Uncertain significance,Globular_Core_75_250,True,0.0,18.56,11.38,9.28,9.28,6.75,0.0,False
+2318597,p.Leu158Ile,158,L,I,VUS,Uncertain significance,Globular_Core_75_250,True,5.42,12.6,9.1,17.8,9.1,11.48,5.42,False
+3044127,p.Ala161Thr,161,A,T,VUS,Uncertain significance,Globular_Core_75_250,True,9.28,13.78,4.79,20.65,4.79,11.18,9.28,False
+2584518,p.Gly162Ser,162,G,S,Pathogenic_LP,Likely pathogenic,Globular_Core_75_250,True,11.55,13.11,4.21,23.36,4.21,14.27,11.55,False
+1675716,p.Met166Thr,166,M,T,VUS,Uncertain significance,Globular_Core_75_250,True,15.65,8.83,5.62,27.6,5.62,19.79,8.83,False
+453066,p.Arg174Cys,174,R,C,VUS,Uncertain significance,Globular_Core_75_250,True,7.76,12.72,3.07,11.03,3.07,3.07,7.76,False
+2013256,p.Arg174His,174,R,H,VUS,Uncertain significance,Globular_Core_75_250,True,7.76,12.72,3.07,11.03,3.07,3.07,7.76,False
+2682512,p.His178Arg,178,H,R,VUS,Uncertain significance,Globular_Core_75_250,True,0.0,22.39,8.19,5.15,5.15,3.77,0.0,False
+4940126,p.Pro180Leu,180,P,L,VUS,Uncertain significance,Handle_Region_180_204,True,3.77,24.02,9.26,2.96,2.96,0.0,2.96,False
+3834114,p.Ala184Thr,184,A,T,VUS,Uncertain significance,Handle_Region_180_204,True,16.01,28.9,8.9,2.47,2.47,0.0,2.47,False
+2313221,p.Arg185Gln,185,R,Q,VUS,Uncertain significance,Handle_Region_180_204,True,19.5,30.43,7.92,3.34,3.34,0.0,3.34,False
+3688494,p.Arg185Leu,185,R,L,VUS,Uncertain significance,Handle_Region_180_204,True,19.5,30.43,7.92,3.34,3.34,0.0,3.34,False
+1929972,p.Arg185Trp,185,R,W,VUS,Uncertain significance,Handle_Region_180_204,True,19.5,30.43,7.92,3.34,3.34,0.0,3.34,False
+1935134,p.Met199Val,199,M,V,VUS,Uncertain significance,Handle_Region_180_204,True,11.18,23.33,8.46,3.59,3.59,0.0,3.59,False
+374755,p.Lys200Glu,200,K,E,VUS,Uncertain significance,Handle_Region_180_204,True,11.56,20.07,4.82,7.07,4.82,0.0,7.07,False
+1981545,p.Tyr206Cys,206,Y,C,VUS,Uncertain significance,Globular_Core_75_250,True,5.12,20.88,8.84,6.25,6.25,2.89,5.12,False
+545503,p.Ile208Met,208,I,M,Pathogenic_LP,Pathogenic,Globular_Core_75_250,True,9.52,14.31,3.82,14.34,3.82,3.09,9.52,False
+597224,p.Ile208Val,208,I,V,VUS,Uncertain significance,Globular_Core_75_250,True,9.52,14.31,3.82,14.34,3.82,3.09,9.52,False
+2138191,p.Glu221Lys,221,E,K,Pathogenic_LP,Likely pathogenic,Globular_Core_75_250,True,8.14,27.58,11.09,7.79,7.79,6.21,7.79,False
+504859,p.Ala223Thr,223,A,T,VUS,Uncertain significance,Globular_Core_75_250,True,5.06,26.26,7.84,8.45,7.84,7.84,5.06,False
+1902739,p.Arg228His,228,R,H,VUS,Uncertain significance,Globular_Core_75_250,True,1.33,21.8,5.45,7.97,5.45,5.45,1.33,False
+4230114,p.Met230Ile,230,M,I,VUS,Uncertain significance,Globular_Core_75_250,True,7.53,16.62,5.49,13.68,5.49,5.49,7.53,False
+1916981,p.Met233Val,233,M,V,VUS,Uncertain significance,Globular_Core_75_250,True,15.41,16.06,9.44,21.22,9.44,9.44,15.41,False
+1969231,p.Ile240Met,240,I,M,VUS,Uncertain significance,Globular_Core_75_250,True,7.96,15.04,9.97,15.38,9.97,12.67,7.96,False
+1930360,p.Lys243Asn,243,K,N,VUS,Uncertain significance,Globular_Core_75_250,True,16.39,10.12,8.8,26.52,8.8,13.74,10.12,False
+4230115,p.Lys243Gln,243,K,Q,VUS,Uncertain significance,Globular_Core_75_250,True,16.39,10.12,8.8,26.52,8.8,13.74,10.12,False
+4798092,p.Val246Ala,246,V,A,VUS,Uncertain significance,Globular_Core_75_250,True,22.36,6.84,3.45,26.13,3.45,12.72,6.84,False
+4230113,p.Pro248Leu,248,P,L,VUS,Uncertain significance,Globular_Core_75_250,True,25.39,6.38,3.13,30.98,3.13,17.87,6.38,False
+3253370,p.Gly252Ser,252,G,S,VUS,Uncertain significance,C_Term_Tail_251_277,True,35.77,16.58,7.92,40.93,7.92,27.88,16.58,False
+1920166,p.Thr257Met,257,T,M,VUS,Uncertain significance,C_Term_Tail_251_277,True,24.14,10.44,6.06,29.45,6.06,15.79,10.44,False
+2063969,p.Val264Ala,264,V,A,VUS,Uncertain significance,C_Term_Tail_251_277,False,,,,,,,,False
+2390946,p.Ala267Val,267,A,V,VUS,Uncertain significance,C_Term_Tail_251_277,False,,,,,,,,False

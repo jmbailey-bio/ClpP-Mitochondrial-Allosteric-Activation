@@ -1,0 +1,560 @@
+{
+  "axis_genes": [
+    "CLPP",
+    "CLPX",
+    "LONP1",
+    "HSPD1",
+    "HSPE1",
+    "SDHA",
+    "SDHB",
+    "TUFM",
+    "DRD2",
+    "DRD3"
+  ],
+  "n_genes": 10,
+  "gnomad_loeuf_convention": "Open Targets Platform v4 reports gnomAD v4 genetic constraint (recommended LoF-intolerance threshold LOEUF < 0.60, vs legacy gnomAD v2.1.1 LOEUF < 0.35; LONP1, HSPD1, HSPE1, and DRD2 all sit in top constrained sextile upperBin6=0 with pLI >= 0.99).",
+  "safety_liabilities_metric_note": "n_safety_liabilities reports total Open Targets target safetyLiability records (n_unique_safety_events counts deduplicated event terms). Zero records reflects curation scope rather than proven absence of toxicity (shared by haploinsufficient LONP1, HSPD1, and HSPE1).",
+  "clpp_constraint": {
+    "gene": "CLPP",
+    "ensembl_id": "ENSG00000125656",
+    "functional_role": "Mitochondrial_ClpP_Peptidase",
+    "approved_name": "caseinolytic mitochondrial matrix peptidase proteolytic subunit",
+    "lof_oe": 0.511,
+    "lof_oe_upper_loeuf": 0.8,
+    "lof_pLI": 0.015,
+    "mis_oe": 0.895,
+    "mis_z_score": 0.9,
+    "syn_oe": 1.159,
+    "sm_approved_drug": 0,
+    "sm_clinical_precedence": 0,
+    "sm_structure_with_ligand": 1,
+    "sm_high_quality_pocket": 0,
+    "n_safety_liabilities": 0,
+    "n_unique_safety_events": 0,
+    "safety_events_sample": "None"
+  },
+  "most_lof_constrained_gene": "HSPD1",
+  "most_missense_constrained_gene": "HSPD1",
+  "genes_with_safety_liabilities": {
+    "SDHB": 1,
+    "DRD2": 47,
+    "DRD3": 9
+  },
+  "genes_with_unique_safety_events": {
+    "SDHB": 1,
+    "DRD2": 42,
+    "DRD3": 9
+  },
+  "safety_details": {
+    "CLPP": [],
+    "CLPX": [],
+    "LONP1": [],
+    "HSPD1": [],
+    "HSPE1": [],
+    "SDHA": [],
+    "SDHB": [
+      {
+        "event": "regulation of transcription factor activity",
+        "datasource": "ToxCast",
+        "effects": []
+      }
+    ],
+    "TUFM": [],
+    "DRD2": [
+      {
+        "event": "body weight gain",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "catalepsy",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "confusion",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "confusion",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "death from cocaine intoxication",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "decreased blood pressure",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased body temperature",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased convulsions",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased gastrointestinal transit",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased heart rate",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "decreased heart rate",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased locomotor activity",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased pain",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased pituitary hormone secretion",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "decreased pituitary hormone secretions",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "decreased/increased Locomotor activity",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "drink > 36 drinks in 24 hours",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "drowsiness",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "general"
+          },
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "drowsiness",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          },
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "drug abuse/dependence",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "emesis",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "extrapyramidal symptoms",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "fainting",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "fibrotic valvular heart disease",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "chronic"
+          }
+        ]
+      },
+      {
+        "event": "gastrointestinal toxicities",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "hallucinations",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "hallucinations",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "heart failure",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "chronic"
+          }
+        ]
+      },
+      {
+        "event": "heroin dependence",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "hyperprolactinemia",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "increased blood pressure",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "increased convulsions",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "increased gastrointestinal motility",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "increased gastrointestinal transit",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "increased sodium excretion",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "increased urinary sodium excretion",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          },
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "increased urine excretion",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "opioid dependence",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "orthostatic hypotension",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "orthostatic hypotension",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "prolactin",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "side effects",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "stereotypy",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "syncope",
+        "datasource": "Bowes et al. (2012)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "general"
+          }
+        ]
+      },
+      {
+        "event": "vomiting",
+        "datasource": "Lynch et al. (2017)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": "acute"
+          }
+        ]
+      },
+      {
+        "event": "weight gain",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "receptor binding",
+        "datasource": "ToxCast",
+        "effects": []
+      }
+    ],
+    "DRD3": [
+      {
+        "event": "Facilitate reward reinforcement",
+        "datasource": "Brennan et al. (2024)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": null
+          }
+        ]
+      },
+      {
+        "event": "Severe akathisia",
+        "datasource": "Brennan et al. (2024)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": null
+          }
+        ]
+      },
+      {
+        "event": "adverse events",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "cognitive impairment",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "extrapyramidal symptoms",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "insomnia",
+        "datasource": "Brennan et al. (2024)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": null
+          }
+        ]
+      },
+      {
+        "event": "nausea",
+        "datasource": "Brennan et al. (2024)",
+        "effects": [
+          {
+            "direction": "Inhibition/Decrease/Downregulation",
+            "dosing": null
+          }
+        ]
+      },
+      {
+        "event": "opioid dependence",
+        "datasource": "ClinPGx",
+        "effects": []
+      },
+      {
+        "event": "role in facilitating drug addiction/dependence",
+        "datasource": "Brennan et al. (2024)",
+        "effects": [
+          {
+            "direction": "Activation/Increase/Upregulation",
+            "dosing": null
+          }
+        ]
+      }
+    ]
+  }
+}

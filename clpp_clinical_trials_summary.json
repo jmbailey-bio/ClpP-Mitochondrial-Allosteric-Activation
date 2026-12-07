@@ -1,0 +1,175 @@
+{
+  "raw_nct_candidates_retrieved": 35,
+  "excluded_non_interventional_or_non_clpp": 4,
+  "excluded_expanded_access_protocols": [
+    {
+      "nct_id": "NCT03134131",
+      "study_type": "EXPANDED_ACCESS",
+      "brief_title": "Expanded Access to ONC201 for Patients With H3 K27M-mutant and/or Midline High Grade Gliomas"
+    },
+    {
+      "nct_id": "NCT04617002",
+      "study_type": "EXPANDED_ACCESS",
+      "brief_title": "Intermediate-size Expanded Access to ONC201 for Patients With H3 K27M-mutant and/or Midline Gliomas"
+    },
+    {
+      "nct_id": "NCT05392374",
+      "study_type": "EXPANDED_ACCESS",
+      "brief_title": "Expanded Access Use of ONC201 in a Patient With Diffuse Intrinsic Pontine Gliomas"
+    }
+  ],
+  "total_interventional_clpp_trials": 31,
+  "healthy_pk_trials": 0,
+  "oncology_therapeutic_trials": 31,
+  "total_oncology_enrollment": 2469,
+  "total_all_enrollment": 2469,
+  "enrollment_type_oncology_counts": {
+    "ACTUAL": 22,
+    "ESTIMATED": 9
+  },
+  "enrollment_type_oncology_sums": {
+    "ACTUAL": 682,
+    "ESTIMATED": 1787
+  },
+  "phase_counts_oncology": {
+    "PHASE2": 13,
+    "PHASE1": 10,
+    "PHASE1/PHASE2": 6,
+    "PHASE3": 2
+  },
+  "status_bucket_oncology": {
+    "Discontinued": 15,
+    "Active": 10,
+    "Completed": 6
+  },
+  "regimen_counts_oncology": {
+    "Monotherapy": 21,
+    "Combination": 9,
+    "Both_Mono_and_Combo": 1
+  },
+  "age_cohort_oncology": {
+    "Adult_Only": 24,
+    "Pediatric_and_Adult": 7
+  },
+  "pediatric_eligible_oncology_n": 7,
+  "pediatric_eligible_oncology_pct": 22.6,
+  "glioma_vs_non_glioma_active_fisher": {
+    "table_2x2": [
+      [
+        6,
+        7
+      ],
+      [
+        4,
+        14
+      ]
+    ],
+    "glioma_active_pct": 46.2,
+    "non_glioma_active_pct": 22.2,
+    "odds_ratio": 3.0,
+    "fisher_p": 0.24689268269091263
+  },
+  "combo_vs_mono_active_fisher": {
+    "table_2x2": [
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        16
+      ]
+    ],
+    "combo_active_pct": 50.0,
+    "mono_active_pct": 23.8,
+    "odds_ratio": 3.2,
+    "fisher_p": 0.22199761838007237
+  },
+  "partner_class_counts_oncology": {
+    "Radiotherapy": 4,
+    "Heme_Venetoclax_Chemo": 3,
+    "ICI_PD1_PDL1": 2,
+    "Chemotherapy_Cytotoxic": 1,
+    "PI3K_mTOR_Paxalisib": 1
+  },
+  "phase3_trials": [
+    {
+      "nct_id": "NCT05476939",
+      "primary_agent": "ONC201 (dordaviprone)",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "indication_bucket": "H3K27M_DMG_Glioma_CNS",
+      "regimen_type": "Combination",
+      "enrollment": 433,
+      "brief_title": "Biological Medicine for Diffuse Intrinsic Pontine Glioma (DIPG) Eradication 2.0"
+    },
+    {
+      "nct_id": "NCT05580562",
+      "primary_agent": "ONC201 (dordaviprone)",
+      "phase": "PHASE3",
+      "status": "RECRUITING",
+      "indication_bucket": "H3K27M_DMG_Glioma_CNS",
+      "regimen_type": "Monotherapy",
+      "enrollment": 510,
+      "brief_title": "ONC201 in H3 K27M-mutant Diffuse Glioma Following Radiotherapy (the ACTION Study)"
+    }
+  ],
+  "indication_summary": [
+    {
+      "indication_bucket": "H3K27M_DMG_Glioma_CNS",
+      "n_trials": 13,
+      "active": 6,
+      "completed": 0,
+      "discontinued": 7,
+      "combo_trials": 4,
+      "pediatric_trials": 6,
+      "total_enrollment": 1867
+    },
+    {
+      "indication_bucket": "Solid_Neuroendocrine",
+      "n_trials": 12,
+      "active": 4,
+      "completed": 4,
+      "discontinued": 4,
+      "combo_trials": 3,
+      "pediatric_trials": 1,
+      "total_enrollment": 453
+    },
+    {
+      "indication_bucket": "AML_Hematologic",
+      "n_trials": 6,
+      "active": 0,
+      "completed": 2,
+      "discontinued": 4,
+      "combo_trials": 3,
+      "pediatric_trials": 0,
+      "total_enrollment": 149
+    }
+  ],
+  "agent_summary": [
+    {
+      "agent": "ONC201 (dordaviprone)",
+      "n_oncology_trials": 27,
+      "active": 6,
+      "completed": 6,
+      "discontinued": 15,
+      "unknown": 0,
+      "combo_trials": 9,
+      "pediatric_trials": 6,
+      "glioma_cns_trials": 10,
+      "total_enrollment": 2106
+    },
+    {
+      "agent": "ONC206",
+      "n_oncology_trials": 4,
+      "active": 4,
+      "completed": 0,
+      "discontinued": 0,
+      "unknown": 0,
+      "combo_trials": 1,
+      "pediatric_trials": 1,
+      "glioma_cns_trials": 3,
+      "total_enrollment": 363
+    }
+  ]
+}
